@@ -8,4 +8,6 @@
 </p>
 
 
-En esta página encontrarás la documentación del proyecto
+En esta página encontrarás la documentación del proyecto:
+
+1. https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores
