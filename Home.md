@@ -1,1 +1,11 @@
-Welcome to the Open-Air-duinoberry wiki!
+<h1 align="center">
+  ¡Bienvenido a la wiki de Open-Air-duinoberry!
+</h1>
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/sensores/public/img/airduinoberry.png">
+  <br><br>
+</p>
+
+
+En esta página encontrarás la documentación del proyecto
