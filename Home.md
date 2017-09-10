@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/sensores/public/img/airduinoberry.png">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/nodeJS/sensores/public/img/airduinoberry.png">
   <br><br>
 </p>
 
