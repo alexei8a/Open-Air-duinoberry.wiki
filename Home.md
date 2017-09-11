@@ -24,4 +24,5 @@ En cada una de las secciones de esta _Wiki_ se describe de manera detallada cada
 2. [Módulo de mediciones, envío de datos por _MQTT_ y generación de alertas](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-mediciones,-envío-de-datos-por-MQTT-y-generación-de-alertas)
 3. [Módulo de visualización](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-visualización)
 4. [Configuración del _hardware_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-hardware)
+5. [Configuración del _software_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-software)
 
