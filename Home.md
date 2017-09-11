@@ -13,7 +13,7 @@
    <br><br>
 Los datos capturados por los sensores son integrados mediante el microcontrolador central de una tarjeta _Arduino_ la cual establece comunicación _Wifi_ con un servidor _Web_, embebido en una _Raspberry Pi 3_, que mediante el uso del protocolo _MQTT_ y el entorno de ejecución para _JavaScript_, _NodeJS_, facilita la inserción de los datos en una base de datos de _MongoDB_, con la cual se interactúa desde el servidor utilizando el lenguaje de intercambio _JSON_ para hacer interopreables los datos. 
    <br><br>
-Además, el servidor implementa métodos para el tratamiento y visualización de datos por medio de un cliente basado en un navegador _Web_, lo cual hace que sean visibles desde diversidad de dispositivos.[^1] 
+Además, el servidor implementa métodos para el tratamiento y visualización de datos por medio de un cliente basado en un navegador _Web_, lo cual hace que sean visibles desde diversidad de dispositivos.
 
 
 Si necesitas ayuda con la configuración y puesta en marcha del proyecto, visita el siguiente [enlace](https://github.com/alexei8a/Open-Air-duinoberry), allí encontrarás los pasos a seguir para comenzar a utilizar tu sistema.
@@ -26,4 +26,9 @@ En cada una de las secciones de esta _Wiki_ se describe de manera detallada cada
 4. [Configuración del _hardware_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-hardware)
 
 
+ 	
+
+I have more [^1] to say up here.
+
 [^1]: To say down here.
+
