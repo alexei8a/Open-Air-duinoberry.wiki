@@ -20,10 +20,11 @@ Si necesitas ayuda con la configuración y puesta en marcha del proyecto, visita
 
 En cada una de las secciones de esta _Wiki_ se describe de manera detallada cada uno de los módulos que componen el sistema.
 
+
 1. [Configuración del _hardware_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-hardware)
-2. [Configuración del _software_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-software)
-3. [Módulo de registro de dispositivos y sensores](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-registro-de-dispositivos-y-sensores)
-4. [Módulo de mediciones, envío de datos por _MQTT_ y generación de alertas](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-mediciones,-envío-de-datos-por-MQTT-y-generación-de-alertas)
-5. [Módulo de visualización](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-visualización)
+1. [Configuración del _software_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-software)
+1. [Módulo de registro de dispositivos y sensores](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-registro-de-dispositivos-y-sensores)
+1. [Módulo de mediciones, envío de datos por _MQTT_ y generación de alertas](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-mediciones,-envío-de-datos-por-MQTT-y-generación-de-alertas)
+1. [Módulo de visualización](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-visualización)
 
 
