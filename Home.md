@@ -20,7 +20,7 @@ Si necesitas ayuda con la configuración y puesta en marcha del proyecto, visita
 
 En esta _Wiki_ se describe de manera detallada cada uno de los módulos que componen el sistema.
 
-1. [Registro de sensores](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores)
-1. [Registro de sensores](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores)
-1. [Registro de sensores](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores)
-1. [Registro de sensores](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores)
+1. [Módulo de registro de sensores y dispositivos](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores)
+2. [Módulo de mediciones, envío de datos por MQTT y generación de alertas](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores)
+3. [Módulo de visualización](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores)
+4. [Configuración del _hardware_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Registro-de-sensores)
