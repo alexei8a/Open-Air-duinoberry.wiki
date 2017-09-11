@@ -25,10 +25,3 @@ En cada una de las secciones de esta _Wiki_ se describe de manera detallada cada
 3. [Módulo de visualización](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-visualización)
 4. [Configuración del _hardware_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-hardware)
 
-
- 	
-
-I have more [^1] to say up here.
-
-[^1]: To say down here.
-
