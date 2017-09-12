@@ -52,5 +52,14 @@ Teniendo en cuenta que se ha descargado la librería [**SFE_BMP180**](https://gi
 Para la conexión del sensor, se usa el siguiente [tutorial](https://hetpro-store.com/TUTORIALES/bmp180-sensor-barometrico/)
 
 ### Sensor _GP2Y1010AU0F_ ### 
+Este sensor, se basa en el principio óptico para su funcionamiento. Internamente tiene un _LED_ infrarrojo que se conecta a una de las salidas digitales de la _Arduino_ y que por medio de principios ópticos es capaz de medir la densidad de polvo presente en el aire. 
+<br><br>
+Su estructura básica consta de 6 terminales (2 para la alimentación del sensor 5V y GND, otros 2 para la alimentación del _LED_ y los otros 2 para la conexión de un condensador y la salida del sensor).
+<br><br>
+La señal proveniente del sensor es análoga, por lo cual debe hacerse un proceso de calibración del sensor para obtener las mediciones.
+<br><br>
+De acuerdo con su [datasheet](https://www.sparkfun.com/datasheets/Sensors/gp2y1010au_e.pdf), este sensor es capaz de medir conecntraciones de hasta 0.1mg/m3.
+<br><br>
+Para la conexión del sensor y la programación de la _Arduino_ se utilizó el siguiente [tutorial](http://www.instructables.com/id/How-to-Interface-With-Optical-Dust-Sensor/).
 
 ### Sensor _GPS Neo-6m_ ### 
