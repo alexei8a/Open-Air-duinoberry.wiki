@@ -2,3 +2,17 @@ La tarjeta _Raspberry Pi 3_ ha sido configurada inicialmente con la instalación
 <br><br>
 A continuación se hace una breve explicación de las herramientas ya instaladas.
 
+## Herramientas ya instaladas ##
+
+  - [_Mosquitto MQTT_](#mosquitto-mqtt)
+  - [_MongoDB_](#mongodb)
+  - [_NodeJS_](#nodejs)
+
+### _Mosquitto MQTT_ ### 
+
+
+### _MongoDB_ ### 
+
+
+### _NodeJS_ ### 
+
