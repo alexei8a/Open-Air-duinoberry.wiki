@@ -115,4 +115,4 @@ A lo largo del desarrollo de los módulos componentes del _software_ embebido en
 | _Mongodb_ | Habilita la comunicación de la aplicación con las bases de datos de _MongoDB_. La principal diferencia con _Mongoose_ es que _MongoDB_ no permite la creación de modelos de datos |
 | _Moment_ | Facilita el uso y maniṕulación de datos propios de la variable tiempo |
 
-### _API's_ y lenguajes utilizados para el _front-end_ s###
+### _API's_ y lenguajes utilizados para el _front-end_ ###
