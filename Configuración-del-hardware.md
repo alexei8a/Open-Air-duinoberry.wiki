@@ -3,14 +3,12 @@ Inicialmente, se utiliza una tarjeta _Arduino UNO_ para probar cada uno de los s
 Para tal fin, se realizan montajes simples y se utilizan programas sencillos que son cargados en la tarjeta, con el fin de mostrar los valores de las mediciones realizadas por cada sensor.
 <br><br>
 
-## Configuración del sistema ##
+## Configuración de los sensores ##
   - [Sensores _DHT11_ y _DHT22_](#sensores-dht11-y-dht22)
   - [Sensores _MQ7_ y _MQ135_](#sensores-mq7-y-mq135)
-  - [Requerimientos para los sensores](#requerimientos-para-los-sensores)
-  - [Configuración de las tarjetas _Arduino UNO Wifi_](#configuración-de-las-tarjetas-arduino-uno-wifi)
-  - [Configuración _Raspberry Pi 3_](#configuración-de-la-raspberry-pi-3)
-  - [Descarga del respositorio y manos a la obra](#descarga-del-repositorio-y-manos-a-la-obra)
-  - [_Wiki_](#wiki)
+  - [Sensor _BMP180_](#sensor-bmp180)
+  - [Sensor _GP2Y1010AU0F_](#sensor-gp2y1010au0f)
+  - [Sensor GPS Neo-6m](#sensor-gps-neo--6m)
 
 ### Sensores _DHT11_ y _DHT22_ ### 
 En la librería descargada [**SimpleDHT**](https://github.com/winlinvip/SimpleDHT) se encuentran ejemplos de la utilización de cada uno de los sensores.
