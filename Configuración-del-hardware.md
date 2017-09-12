@@ -74,10 +74,8 @@ Para la conexión del sensor se utiliza el siguiente [tutorial](http://www.nayla
 ## Configuración de los dispositivos de medición ##
 
   - [Disposiciones generales](#disposiciones-generales)
-  - [Sensores _MQ7_ y _MQ135_](#sensores-mq7-y-mq135)
-  - [Sensor _BMP180_](#sensor-bmp180)
-  - [Sensor _GP2Y1010AU0F_](#sensor-gp2y1010au0f)
-  - [Sensor _GPS Neo-6m_](#sensor-gps-neo-6m)
+  - [_Arduino UNO_](#arduino-uno)
+  - [_Arduino UNO Wifi 1 y 2_](#arduino-uno-wifi-1-y-2)
 
 ### Disposiciones generales ###
 
@@ -91,5 +89,7 @@ Después de haber probado cada uno de los sensores, se procede a hacer la conexi
 
 Los programas de _Arduino_ y los esquemas de conexión de _Fritzing_ se encuentran disponibles en las carpetas **Arduino** y **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry).
 
+### _Arduino UNO_ ###
 
+### _Arduino UNO Wifi 1 y 2_ ###
 
