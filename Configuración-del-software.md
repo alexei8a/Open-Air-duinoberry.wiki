@@ -88,3 +88,7 @@ Cuando ya se encuentra instalado este gestor de bases de datos, puede ser probad
 ### Módulos _NodeJS_ ### 
 A lo largo del desarrollo de los módulos componentes del _software_ embebido en la _raspberry_ se utiliza una serie de módulos que se resumen en la siguiente tabla.
 
+ 
+| Módulo | Aporte al sistema |
+| ----- | ----- |
+| _Express_ | Infraestructura de aplicaciones _web_ _NodeJS_ que proporciona un conjunto sólido de características para las aplicaciones _web_ y móviles. Cuenta con gran variedad de métodos _HTTP_ y un _middleware_  que facilita la creación de aplicaciones. |
