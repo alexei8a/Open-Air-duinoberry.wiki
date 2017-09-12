@@ -66,10 +66,19 @@ Este archivo `package.json` contiene todas las dependencias y módulos instalado
 Para instalar un módulo se ejecuta `npm install nombre_mod --save` reemplazando nombre_mod por el nombre del módulo en cuestión. El uso del parámetro --save hace que se guarde la dependencia del módulo instalado en el archivo `package.json`
 <br><br>
 Cuando se importa un proyecto ya realizado, se deben verificar las depencias, entrando a la carpeta principal del proyecto y ejecutando `npm install`, de esta manera los módulos que están referenciados en el `package.json` son instalados para la ejecución del código.
-
 <br><br>
+Para más información sobre _NodeJS_ puedes revisar su [documentación](https://nodejs.org/es/docs/)
 
 ## Herramientas y módulos a instalar ##
 
 En esta sección se hace explican algunos detalles relevantes de las herramientas y módulos de _NodeJS_ de los que hace uso el proyecto.
 
+  - [_Redis_](#redis)
+  - [Módulos _NodeJS_](#módulos-nodejs)
+
+### _Redis_ ### 
+
+
+
+
+### Módulos _NodeJS_ ### 
