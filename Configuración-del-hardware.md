@@ -108,6 +108,8 @@ El esquema de conexión `GPS.fzz` se encuentra dispobile en la carpeta **Fritzin
 La tarjeta _Arduino_ es programada con el _sketch_ `StandardFirmdata` disponible en la librería `Firmdata` del _Arduino IDE_. Se utiliza este programa para que esta tarjeta se comunique con la _Raspberry_ mediante un código escrito en _NodeJS_ que utiliza _Jhonny-five_ para adquirir los datos y hacer su procesamiento.
 <br><br>
 Para hacer una prueba inicial se utiliza el siguiente [tutorial](http://johnny-five.io/news/johnny-five-gps-class/) con el fin de adquirir los datos de latitud y longitud del sistema, que serán cargados en el servidor.
+<br><br>
+Esta tarjeta únicamente envía el dato inicial de posicionamiento del sistema, pues se supone que éste se encuentra fijo.
 
 
 ### _Arduino UNO Wifi 1 y 2_ ###
@@ -118,3 +120,5 @@ Los mensajes enviados por los sensores se encuentran en el lenguaje de intercamb
 En cada una de estas tarjetas se conectan 3 sensores, con el fin de utilizar un tópico _MQTT_ por cada uno de ellos.
 <br><br>
 Los diagramas de conexión `MQ7_DHT11_BMP180.fzz` y `MQ135_DHT22_GPY.fzz` se encuentran disponibles en la carpeta **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry). De igual manera, los códigos _Arduino_  correspondientes: `CO_DHT11_BMP_MQTT.ino`  y  `CO2_DHT22_Polvo_MQTT.ino` se pueden encontrar en la carpeta **Arduino** del mismo [repositorio](https://github.com/alexei8a/Open-Air-duinoberry)
+<br><br>
+Las mediciones de cada uno de los sensores son enviadas por el protocolo _MQTT_ hacia el **broker** cada 30 segundos. Sin embargo, este tiempo puede ser modificado fácilmente al cambiar el valor del _delay_ en los códigos _Arduino_
