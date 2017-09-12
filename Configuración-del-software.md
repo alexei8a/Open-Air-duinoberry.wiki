@@ -115,6 +115,8 @@ A lo largo del desarrollo de los módulos componentes del _software_ embebido en
 | _Mongodb_ | Habilita la comunicación de la aplicación con las bases de datos de _MongoDB_. La principal diferencia con _Mongoose_ es que _MongoDB_ no permite la creación de modelos de datos |
 | _Moment_ | Facilita el uso y maniṕulación de datos propios de la variable tiempo |
 
+Todos estos módulos de _NodeJS_ son instalados en la carpeta requerida mediante el comando `npm install nombre_modulo --save` donde cada nombre de módulo se escribe en minúsculas.
+
 ### _API's_ y lenguajes utilizados para el _front-end_ ###
 
 Las aplicaciones realizadas con _NodeJS_ pueden ser accedidas mediante un navegador _Web_, mediante la conexión con la dirección _IP_ donde se encuentra alojado el servicio, esto sin importar si se trata de un PC, un portátil, una _Tablet_, un _Smartphone_ u otra clase de dispositivo.
@@ -128,3 +130,5 @@ El diseño _front-end_ del cliente se basa en la interactividad y la respuesta d
 | _HTML_ | Lenguaje estándar a cargo del [**W3C**](https://www.w3.org/) que define la estructura básica y el código necesario para definir el contenido de un sitio _Web_ |
 | _CSS_ | Lenguaje que se utiliza para describir el estilo de un documento _HTML_. Con este lenguaje se diseña el estilo de los diferentes componentes de una página web. |
 | _Bootstrap_ | _Framework_ para _HTML, CSS y JavaScript_ muy popular para el desarrollo de sitios _web_ interactivos y móviles |
+
+Las  _API's_ y _Frameworks_ utilizados no se descargan localmente, sino que son cargados mediante los _CDN_ (redes de entrega de contenidos, que básicamente son redes de computadores que tienen copias de datos en varios puntos de la red, permitiendo que los usuarios accedan rápidamente a los datos) directamente en la capa _front-end_ del cliente.
