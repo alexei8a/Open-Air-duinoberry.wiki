@@ -77,8 +77,14 @@ En esta sección se hace explican algunos detalles relevantes de las herramienta
   - [Módulos _NodeJS_](#módulos-nodejs)
 
 ### _Redis_ ### 
-
-
-
+Es un motor de base de datos en memoria que se basa en el almacenamiento de tablas _hash_ (clave/valor) que puede ser utilizado para la implementación de bases de datos persistentes.
+<br><br>
+Esta base de datos, compĺementa el servicio ofrecido por _MongoDB_ en el módulo de registro de dispositivos y sensores.
+<br><br>
+Se hace necesario realizar la instalación de este gestor como un programa aparte. En el siguiente [link](http://mjavery.blogspot.com.co/2016/05/setting-up-redis-on-raspberry-pi.html) se encuentra el proceso de instalación y puesta a punto de _redis_. Es importante aclarar que la línea `sudo update-rc.d redis defaults` debe ser modificada por `sudo update-rc.d redis_6379 defaults` para que la aplicación se ejecute cada vez que se inicia el sistema operativo correctamente.
+<br><br>
+Cuando ya se encuentra instalado este gestor de bases de datos, puede ser probado mediante el comando `redis-cli` a lo cual debe responder `127.0.0.1:6379>`
 
 ### Módulos _NodeJS_ ### 
+A lo largo del desarrollo de los módulos componentes del _software_ embebido en la _raspberry_ se utiliza una serie de módulos que se resumen en la siguiente tabla.
+
