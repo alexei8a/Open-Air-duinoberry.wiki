@@ -126,4 +126,6 @@ Las mediciones de cada uno de los sensores son enviadas por el protocolo _MQTT_ 
 ### JSON ###
 Formato de texto bastante ligero que es de fácil lectura y escritura tanto para los humanos como para las máquinas, siendo independiente del lenguaje que lo genere.
 <br><br>
-De manera general un documento JSON se compone de dos estructuras: una colección de pares nombre/valor y una lista ordenada de valores.
+De manera general un documento _JSON_ se compone de dos estructuras: una colección de pares nombre/valor y una lista ordenada de valores.
+<br><br>
+Para mayor información sobre _JavaScript Object Notation (JSON)_ puedes visitar el siguiente [enlace](https://www.w3schools.com/js/js_json_intro.asp)
