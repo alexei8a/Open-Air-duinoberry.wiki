@@ -1,8 +1,14 @@
 La tarjeta _Raspberry Pi 3_ ha sido configurada inicialmente con la instalación de algunas herramientas útiles para la implementación del servidor _back-end_ y el cliente _front-end_ de la aplicación _web_ que se implementa en el sistema.
 <br><br>
-A continuación se hace una breve explicación de las herramientas ya instaladas.
+A continuación se hace una breve explicación de las herramientas ya instaladas y otras que se deben instalar.
+
+## Herramientas ##
+  - [Herramientas ya instaladas](#herramientas-ya-instaladas)
+  - [Herramientas y módulos a instaladar](#herramientas-y-módulos-a-instalar)
 
 ## Herramientas ya instaladas ##
+
+En esta sección se hace explican algunos detalles relevantes de las herramientas que se han instalado en la configuración inicial del sistema.
 
   - [_Mosquitto MQTT_](#mosquitto-mqtt)
   - [_MongoDB_](#mongodb)
@@ -62,3 +68,8 @@ Para instalar un módulo se ejecuta `npm install nombre_mod --save` reemplazando
 Cuando se importa un proyecto ya realizado, se deben verificar las depencias, entrando a la carpeta principal del proyecto y ejecutando `npm install`, de esta manera los módulos que están referenciados en el `package.json` son instalados para la ejecución del código.
 
 <br><br>
+
+## Herramientas y módulos a instalar ##
+
+En esta sección se hace explican algunos detalles relevantes de las herramientas y módulos de _NodeJS_ de los que hace uso el proyecto.
+
