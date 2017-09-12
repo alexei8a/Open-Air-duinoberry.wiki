@@ -3,7 +3,7 @@ Inicialmente, se utiliza una tarjeta _Arduino UNO_ para probar cada uno de los s
 Para tal fin, se realizan montajes simples y se utilizan programas sencillos que son cargados en la tarjeta, con el fin de mostrar los valores de las mediciones realizadas por cada sensor.
 <br><br>
 
-## Configuración de los sensores ##
+## Configuración de los sensores individualmente ##
   - [Sensores _DHT11_ y _DHT22_](#sensores-dht11-y-dht22)
   - [Sensores _MQ7_ y _MQ135_](#sensores-mq7-y-mq135)
   - [Sensor _BMP180_](#sensor-bmp180)
@@ -70,3 +70,13 @@ La señal de salida del sensor es conectada a un puerto serial de la tarjeta _Ar
 El sistema GPS incorporado en este sensor presenta dificultades para el posicionamiento cuando se prueba en interiores, haciendo necesario que se ubique cerca de las ventanas. Por otra parte, en espacios abiertos el sensor presenta un mejor rendimiento. Para conocer más detalles del módulo sensor puedes visitar su [datasheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf)
 <br><br>
 Para la conexión del sensor se utiliza el siguiente [tutorial](http://www.naylampmechatronics.com/blog/18_Tutorial-M%C3%B3dulo-GPS-con-Arduino.html), pero el código cargado a la _Arduino_ se obtiene de los ejemplos de la librería [**TinyGPS++**](http://arduiniana.org/libraries/tinygpsplus/).
+
+## Configuración de los dispositivos de medición ##
+
+Después de haber probado cada uno de los sensores, se procede a hacer la conexión de cada uno de ellos a los dispositivos correspondientes, de acuerdo a la siguiente distribución:
+
+| Tarjeta _Arduino_ | Sensores conectados | Protocolo de comunicación | Programa cargado en la tarjeta | Esquema de conexión |
+| ----- | ---- | ---- | ---- | ---- |
+| _UNO Wifi_ | _MQ7_, _BMP180_ y _DHT11_ | MQTT |  |  |
+| _UNO Wifi 2_ | _MQ135_, _GP2Y1010AU0F_ y _DHT22_ | MQTT |  |  |
+| _UNO_ | _GPS Neo-6m_ | Comunicación serial |  |  |
