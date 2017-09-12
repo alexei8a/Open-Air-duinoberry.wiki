@@ -3,6 +3,11 @@ Inicialmente, se utiliza una tarjeta _Arduino UNO_ para probar cada uno de los s
 Para tal fin, se realizan montajes simples y se utilizan programas sencillos que son cargados en la tarjeta, con el fin de mostrar los valores de las mediciones realizadas por cada sensor.
 <br><br>
 
+## Configuración ##
+
+  - [Configuración de los sensores individualmente](#configuración-de-los-sensores-individualmente)
+  - [Configuración de los dispositivos de medición](#configuración-de-los-dispositivos-de-medición)
+
 ## Configuración de los sensores individualmente ##
   - [Sensores _DHT11_ y _DHT22_](#sensores-dht11-y-dht22)
   - [Sensores _MQ7_ y _MQ135_](#sensores-mq7-y-mq135)
