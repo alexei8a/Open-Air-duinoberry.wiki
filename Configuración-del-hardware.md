@@ -11,6 +11,12 @@ Para tal fin, se realizan montajes simples y se utilizan programas sencillos que
   - [Sensor GPS Neo-6m](#sensor-gps-neo--6m)
 
 ### Sensores _DHT11_ y _DHT22_ ### 
+Estos dispositivos de medición, constan de tres terminales, de las cuales una es la salida digital del sensor y las otras dos son la alimentación del mismo.
+<br><br>
+El sensor DHT11 funciona para mediciones de temperatura entre 0 y 50ºC, ofreciendo una precisión de ±2ºC. En cuanto a la humedad relativa, su rango de funcionamiento es de 20 a 90% de humedad en el aire, con una precisión de ±5%. Sin embargo, estas condiciones pueden variar de acuerdo a la temperatura de operación del sensor. Para mayores especificaciones, se puede revisar su [datasheet](http://www.micropik.com/PDF/dht11.pdf)
+<br><br>
+Por su parte el sensor DHT22 funciona para mediciones de temperatura entre -40 y 80ºC, ofreciendo una precisión de ±0.5ºC. En cuanto a la humedad relativa, su rango de funcionamiento es de 0 a 100% de humedad en el aire, con una precisión de ±2%. Sin embargo, al igual que con el DHT11, estas condiciones pueden variar de acuerdo a la temperatura de operación del sensor. Para mayores especificaciones, se puede revisar su [datasheet]( https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf)
+<br><br>
 En la librería descargada [**SimpleDHT**](https://github.com/winlinvip/SimpleDHT) se encuentran ejemplos de la utilización de cada uno de los sensores.
 <br><br>
 Se hará uso de los programas `DHT11Default.ino` y `DHT22Default.ino`
