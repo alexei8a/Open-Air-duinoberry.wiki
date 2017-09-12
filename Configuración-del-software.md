@@ -45,4 +45,20 @@ _MongoDB_ organiza sus bases de datos en colecciones, y dentro de ellas se inser
 Para conocer más sobre _MongoDB_ puedes ver los videotutoriales disponibles en el siguiente [enlace](https://codigofacilito.com/cursos/mongodb)
 
 ### _NodeJS_ ### 
+Este entorno de ejecución de _Javascript_ utiliza como gestor de paquetes _npm_ que consiste en un amplio repositorio de _API's_ e interfaces que son importadas fácilmente en los programas desarrollados en _NodeJS_.
+<br><br>
+_NodeJS_ utiliza entradas y salidas asíncronas que pueden ejecutarse concurrentemente en gran cantidad en un único hilo de ejecución. De esta manera, este entorno de ejecución, responde a aplciaciones que hacen muchas solicitudes en un pequeño lapso de tiempo, mediante la utilización de funciones _callback_.
+<br><br>
+De esta manera, _NodeJS_ se convierte en una herramienta útil para el procesamiento de las mediciones provenientes de los sensores que se efectuarán constantemente durante la ejecución del código.
+<br><br>
+_NodeJS_ cuenta con algunos "módulos básicos" compilados en el momento de la instalación. También es posible descargar nuevos módulos mediante el uso de _npm_ o mediante la carga de archivos _JavaScript_.
+<br><br>
+Para la creación de un proyecto en _NodeJS_ se crea una carpeta raíz para el proyecto, y después de ingresar a ella en una **terminal** se hace la incialización del proyecto con el comando `npm init` que pregunta los datos iniciales del proyecto y creará un archivo llamado `package.json` con las respuestas a las preguntas realizadas al ejecutar el comando.
+<br><br>
+Este archivo `package.json` contiene todas las dependencias y módulos instalados para la ejecución del proyecto.
+<br><br>
+Para instalar un módulo se ejecuta `npm install nombre_mod --save` reemplazando nombre_mod por el nombre del módulo en cuestión. El uso del parámetro --save hace que se guarde la dependencia del módulo instalado en el archivo `package.json`
+<br><br>
+Cuando se importa un proyecto ya realizado, se deben verificar las depencias, entrando a la carpeta principal del proyecto y ejecutando `npm install`, de esta manera los módulos que están referenciados en el `package.json` son instalados para la ejecución del código.
 
+<br><br>
