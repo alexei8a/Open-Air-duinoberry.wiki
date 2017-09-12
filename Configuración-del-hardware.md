@@ -73,6 +73,14 @@ Para la conexión del sensor se utiliza el siguiente [tutorial](http://www.nayla
 
 ## Configuración de los dispositivos de medición ##
 
+  - [Disposiciones generales](#disposiciones-generales)
+  - [Sensores _MQ7_ y _MQ135_](#sensores-mq7-y-mq135)
+  - [Sensor _BMP180_](#sensor-bmp180)
+  - [Sensor _GP2Y1010AU0F_](#sensor-gp2y1010au0f)
+  - [Sensor _GPS Neo-6m_](#sensor-gps-neo-6m)
+
+### Disposiciones generales ###
+
 Después de haber probado cada uno de los sensores, se procede a hacer la conexión de cada uno de ellos a los dispositivos correspondientes, de acuerdo a la siguiente distribución:
 
 | Tarjeta _Arduino_ | Sensores conectados | Protocolo de comunicación | Programa cargado en la tarjeta | Esquema de conexión |
@@ -80,5 +88,8 @@ Después de haber probado cada uno de los sensores, se procede a hacer la conexi
 | _UNO Wifi_ | _MQ7_, _BMP180_ y _DHT11_ | MQTT | `CO_DHT11_BMP_MQTT.ino` | `MQ7_DHT11_BMP180.fzz` |
 | _UNO Wifi 2_ | _MQ135_, _GP2Y1010AU0F_ y _DHT22_ | MQTT | `CO2_DHT22_Polvo_MQTT.ino` | `MQ135_DHT22_GPY.fzz` |
 | _UNO_ | _GPS Neo-6m_ | Comunicación serial | `StandardFirmdata` disponible en la librería `Firmdata` | `GPS.fzz` |
+
+Los programas de _Arduino_ y los esquemas de conexión de _Fritzing_ se encuentran disponibles en las carpetas **Arduino** y **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry).
+
 
 
