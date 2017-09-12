@@ -8,7 +8,7 @@ Para tal fin, se realizan montajes simples y se utilizan programas sencillos que
   - [Sensores _MQ7_ y _MQ135_](#sensores-mq7-y-mq135)
   - [Sensor _BMP180_](#sensor-bmp180)
   - [Sensor _GP2Y1010AU0F_](#sensor-gp2y1010au0f)
-  - [Sensor _GPS Neo-6m_](#sensor-gps-neo--6m)
+  - [Sensor _GPS Neo-6m_](#sensor-gps-neo-6m)
 
 ### Sensores _DHT11_ y _DHT22_ ### 
 Estos dispositivos de medición, constan de tres terminales, de las cuales una es la salida digital del sensor y las otras dos son la alimentación del mismo.
