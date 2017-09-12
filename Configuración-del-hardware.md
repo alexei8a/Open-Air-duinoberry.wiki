@@ -8,7 +8,7 @@ Para tal fin, se realizan montajes simples y se utilizan programas sencillos que
   - [Sensores _MQ7_ y _MQ135_](#sensores-mq7-y-mq135)
   - [Sensor _BMP180_](#sensor-bmp180)
   - [Sensor _GP2Y1010AU0F_](#sensor-gp2y1010au0f)
-  - [Sensor GPS Neo-6m](#sensor-gps-neo--6m)
+  - [Sensor _GPS Neo-6m_](#sensor-gps-neo--6m)
 
 ### Sensores _DHT11_ y _DHT22_ ### 
 Estos dispositivos de medición, constan de tres terminales, de las cuales una es la salida digital del sensor y las otras dos son la alimentación del mismo.
@@ -17,10 +17,31 @@ El sensor DHT11 funciona para mediciones de temperatura entre 0 y 50ºC, ofrecie
 <br><br>
 Por su parte el sensor DHT22 funciona para mediciones de temperatura entre -40 y 80ºC, ofreciendo una precisión de ±0.5ºC. En cuanto a la humedad relativa, su rango de funcionamiento es de 0 a 100% de humedad en el aire, con una precisión de ±2%. Sin embargo, al igual que con el DHT11, estas condiciones pueden variar de acuerdo a la temperatura de operación del sensor. Para mayores especificaciones, se puede revisar su [datasheet]( https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf)
 <br><br>
+Ambos sensores incluyen un componente de medida de humedad que funciona de manera resistiva, y un termistor NTC para la medida de temperatura. Las señales de medición se conectan con un microcontrolador que las digitaliza en 8 bits para dar una medición digital de las variables.
+<br><br>
 En la librería descargada [**SimpleDHT**](https://github.com/winlinvip/SimpleDHT) se encuentran ejemplos de la utilización de cada uno de los sensores.
 <br><br>
 Se hará uso de los programas `DHT11Default.ino` y `DHT22Default.ino`
 <br><br>
 En cuanto a los esquemas de conexión de los sensores se utilizan los que se encuentran referenciados en el siguiente [tutorial](http://www.naylampmechatronics.com/blog/40_Tutorial-sensor-de-temperatura-y-humedad-DHT1.html)
+
 ### Sensores _MQ7_ y _MQ135_ ### 
-Estos sensores análogos son sensibles a diferentes gases ambientales
+Estos sensores análogos son sensibles a diferentes gases ambientales como: **Monóxido de Carbono** (CO) (_MQ7_) y **Dióxido de carbono** (CO2), **Óxidos de nitrógeno** (NOx) y **Amoniaco** (NH3) (_MQ135_).
+<br><br>
+Estos sensores, constan de cuatro terminales, una de ellas es una salida análoga, otra es una salida digital y las demás se usan para alimentación del dispositivo.
+<br><br>
+El sensor _MQ7_ es capaz de medir la concentración de (CO) en el aire en un rango de 10 a 10000 ppm, con una sensibilidad de ±3%. Para mayores especificaciones, se puede revisar su [datasheet](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf)
+<br><br>
+Dependiendo de los valores de las resistencias de carga, el sensor _MQ135_ puede medir gases como el dióxido de carbono, el metano, entre otros. Para mayores especificaciones, se puede revisar su [datasheet]( https://www.olimex.com/Products/Components/Sensors/SNS-MQ135/resources/SNS-MQ135.pdf)
+<br><br>
+Para la correcta utilización de estos sensores, se hace necesario realizar una calibración consistente en conectarlo a una fuente de alimentación durante 24 horas continuas y posteriormente ajustar las resistencias de carga para realizar la medición. El ajuste de las resistencias  de carga y curvas de calibración de los sensores se hizo basado en el siguiente [proyecto](https://github.com/UlisesGascon/Calidad-del-Aire)
+<br><br>
+Además, se requiere utilizar el conversor Análogo – Digital con que cuenta el microcontrolador de la tarjeta, para obtener una lectura digital de la concentración de los gases en el aire.
+<br><br>
+En cuanto a los esquemas de conexión de los sensores se utilizan los que se encuentran referenciados en el siguiente [tutorial](http://www.naylampmechatronics.com/blog/42_Tutorial-sensores-de-gas-MQ2-MQ3-MQ7-y-MQ13.html)
+
+### Sensor _BMP180_ ### 
+
+### Sensor _GP2Y1010AU0F_ ### 
+
+### Sensor _GPS Neo-6m_ ### 
