@@ -115,7 +115,7 @@ Esta tarjeta únicamente envía el dato inicial de posicionamiento del sistema, 
 ### _Arduino UNO Wifi 1 y 2_ ###
 Estas tarjetas tienen internamente un módulo _ESP8266_ que les permite conectarse a internet. Además, tienen una interfaz de configuración _MQTT_ que permite utilizar máximo 3 tópicos para el envío y recepción de mensajes.
 <br><br>
-Los mensajes enviados por los sensores se encuentran en el lenguaje de intercambio _JSON_ [#json], que facilita su entendimiento tanto poe los humanos como por las máquinas.
+Los mensajes enviados por los sensores se encuentran en el lenguaje de intercambio _JSON_ (#json), que facilita su entendimiento tanto poe los humanos como por las máquinas.
 <br><br>
 En cada una de estas tarjetas se conectan 3 sensores, con el fin de utilizar un tópico _MQTT_ por cada uno de ellos.
 <br><br>
