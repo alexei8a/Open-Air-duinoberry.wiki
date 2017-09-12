@@ -93,7 +93,7 @@ A lo largo del desarrollo de los módulos componentes del _software_ embebido en
 | ----- | ----- |
 | _Express_ | Infraestructura de aplicaciones _web_ _NodeJS_ que proporciona un conjunto sólido de características para las aplicaciones _web_ y móviles. Cuenta con gran variedad de métodos _HTTP_ y un _middleware_  que facilita la creación de aplicaciones |
 | _Socket.io_ |Librería de _NodeJS_ que permite crear aplicaciones en tiempo real para casi todos los navegadores y dispositivos móviles, utilizando diferentes mecanismos y protocolos de transporte |
-| _Jhonny-five_ | | _framework: de programación de código abierto utilizado para aplicaciones de robótica e _IoT_, que permite escribir programas para _Arduino_ y _Raspberry_|
-| _JADE_ | | Motor de plantillas de alto rendimiento, implementado con JavaScript para _NodeJS_ y navegadores. Permite realizar documentos _HTML_ para optimizar las rutas en las aplicaciones _web_ |
-| _Handlebars_ | | Motor de plantillas, parecido a _JADE_, que es utilizado para la creación de plantillas de tablas y gráficas. |
-| _Chart.js_ | | Generador de  gráficos, basado en JavaScript que simplifica la labor de elaborar diagramas y figuras basadas en datos |
+| _Jhonny-five_  | _framework: de programación de código abierto utilizado para aplicaciones de robótica e _IoT_, que permite escribir programas para _Arduino_ y _Raspberry_ |
+| _JADE_ |   Motor de plantillas de alto rendimiento, implementado con JavaScript para _NodeJS_ y navegadores. Permite realizar documentos _HTML_ para optimizar las rutas en las aplicaciones _web_  |
+| _Handlebars_  | Motor de plantillas, parecido a _JADE_, que es utilizado para la creación de plantillas de tablas y gráficas. |
+| _Chart.js_ | Generador de  gráficos, basado en JavaScript que simplifica la labor de elaborar diagramas y figuras basadas en datos |
