@@ -9,6 +9,9 @@ Para tal fin, se realizan montajes simples y se utilizan programas sencillos que
   - [Configuración de los dispositivos de medición](#configuración-de-los-dispositivos-de-medición)
 
 ## Configuración de los sensores individualmente ##
+
+A continuación se hace una breve explicación de cada uno de los sensores utilizados y su configuración general.
+
   - [Sensores _DHT11_ y _DHT22_](#sensores-dht11-y-dht22)
   - [Sensores _MQ7_ y _MQ135_](#sensores-mq7-y-mq135)
   - [Sensor _BMP180_](#sensor-bmp180)
@@ -78,6 +81,8 @@ Para la conexión del sensor se utiliza el siguiente [tutorial](http://www.nayla
 
 ## Configuración de los dispositivos de medición ##
 
+En esta sección se presentan las características relevantes de los dispositivos de medición que se implementan con el uso de las tarjetas _Arduino_.
+
   - [Disposiciones generales](#disposiciones-generales)
   - [_Arduino UNO_](#arduino-uno)
   - [_Arduino UNO Wifi 1 y 2_](#arduino-uno-wifi-1-y-2)
@@ -96,5 +101,20 @@ Los programas de _Arduino_ y los esquemas de conexión de _Fritzing_ se encuentr
 
 ### _Arduino UNO_ ###
 
-### _Arduino UNO Wifi 1 y 2_ ###
+Esta tarjeta de desarrollo tiene conectado únicamente el _GPS_ y se comunicará con la _Raspberry Pi 3_ mediante la comunicación serial propia del cable _USB_. 
+<br><br>
+El esquema de conexión `GPS.fzz` se encuentra dispobile en la carpeta **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry)
+<br><br>
+La tarjeta _Arduino_ es programada con el _sketch_ `StandardFirmdata` disponible en la librería `Firmdata` del _Arduino IDE_. Se utiliza este programa para que esta tarjeta se comunique con la _Raspberry_ mediante un código escrito en _NodeJS_ que utiliza _Jhonny-five_ para adquirir los datos y hacer su procesamiento.
+<br><br>
+Para hacer una prueba inicial se utiliza el siguiente [tutorial](http://johnny-five.io/news/johnny-five-gps-class/) con el fin de adquirir los datos de latitud y longitud del sistema, que serán cargados en el servidor.
 
+
+### _Arduino UNO Wifi 1 y 2_ ###
+Estas tarjetas tienen internamente un módulo _ESP8266_ que les permite conectarse a internet. Además, tienen una interfaz de configuración _MQTT_ que permite utilizar máximo 3 tópicos para el envío y recepción de mensajes.
+<br><br>
+Los mensajes enviados por los sensores se encuentran en el lenguaje de intercambio _JSON_, que facilita su entendimiento tanto poe los humanos como por las máquinas.
+<br><br>
+En cada una de estas tarjetas se conectan 3 sensores, con el fin de utilizar un tópico _MQTT_ por cada uno de ellos.
+<br><br>
+Los diagramas de conexión `MQ7_DHT11_BMP180.fzz` y `MQ135_DHT22_GPY.fzz` se encuentran disponibles en la carpeta **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry). De igual manera, los códigos _Arduino_  correspondientes: `CO_DHT11_BMP_MQTT.ino`  y  `CO2_DHT22_Polvo_MQTT.ino` se pueden encontrar en la carpeta **Arduino** del mismo [repositorio](https://github.com/alexei8a/Open-Air-duinoberry)
