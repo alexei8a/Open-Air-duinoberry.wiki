@@ -116,3 +116,15 @@ A lo largo del desarrollo de los módulos componentes del _software_ embebido en
 | _Moment_ | Facilita el uso y maniṕulación de datos propios de la variable tiempo |
 
 ### _API's_ y lenguajes utilizados para el _front-end_ ###
+
+Las aplicaciones realizadas con _NodeJS_ pueden ser accedidas mediante un navegador _Web_, mediante la conexión con la dirección _IP_ donde se encuentra alojado el servicio, esto sin importar si se trata de un PC, un portátil, una _Tablet_, un _Smartphone_ u otra clase de dispositivo.
+<br><br>
+El diseño _front-end_ del cliente se basa en la interactividad y la respuesta de las aplicaciones a las solicitudes del usuario final. Para esto, se utilizan algunas técnicas, lenguajes y _API's_ que se describen en la siguiente tabla.
+
+| Nombre | Aporte al sistema |
+| ----- | ----- |
+| _AJAX_ | Técnica de desarrollo web que es utilizada para la creación de aplicaciones interactivas que son ejecutadas por el cliente. mientras se mantiene una comunicación asíncrona con el servidor |
+| _JQery_ |Librería amplia y versátil de JavaScript que funciona en gran variedad de navegadores y hace que las peticiones _AJAX_ y la manipulación de documentos _HTML_ se haga de manera más sencilla |
+| _HTML_ | Lenguaje estándar a cargo del [**W3C**](https://www.w3.org/) que define la estructura básica y el código necesario para definir el contenido de un sitio _Web_ |
+| _CSS_ | Lenguaje que se utiliza para describir el estilo de un documento _HTML_. Con este lenguaje se diseña el estilo de los diferentes componentes de una página web. |
+| _Bootstrap_ | _Framework_ para _HTML, CSS y JavaScript_ muy popular para el desarrollo de sitios _web_ interactivos y móviles |
