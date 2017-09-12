@@ -115,10 +115,15 @@ Esta tarjeta únicamente envía el dato inicial de posicionamiento del sistema, 
 ### _Arduino UNO Wifi 1 y 2_ ###
 Estas tarjetas tienen internamente un módulo _ESP8266_ que les permite conectarse a internet. Además, tienen una interfaz de configuración _MQTT_ que permite utilizar máximo 3 tópicos para el envío y recepción de mensajes.
 <br><br>
-Los mensajes enviados por los sensores se encuentran en el lenguaje de intercambio _JSON_, que facilita su entendimiento tanto poe los humanos como por las máquinas.
+Los mensajes enviados por los sensores se encuentran en el lenguaje de intercambio _JSON_[#json], que facilita su entendimiento tanto poe los humanos como por las máquinas.
 <br><br>
 En cada una de estas tarjetas se conectan 3 sensores, con el fin de utilizar un tópico _MQTT_ por cada uno de ellos.
 <br><br>
 Los diagramas de conexión `MQ7_DHT11_BMP180.fzz` y `MQ135_DHT22_GPY.fzz` se encuentran disponibles en la carpeta **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry). De igual manera, los códigos _Arduino_  correspondientes: `CO_DHT11_BMP_MQTT.ino`  y  `CO2_DHT22_Polvo_MQTT.ino` se pueden encontrar en la carpeta **Arduino** del mismo [repositorio](https://github.com/alexei8a/Open-Air-duinoberry)
 <br><br>
 Las mediciones de cada uno de los sensores son enviadas por el protocolo _MQTT_ hacia el **broker** cada 30 segundos. Sin embargo, este tiempo puede ser modificado fácilmente al cambiar el valor del _delay_ en los códigos _Arduino_
+
+### JSON ###
+Formato de texto bastante ligero que es de fácil lectura y escritura tanto para los humanos como para las máquinas, siendo independiente del lenguaje que lo genere.
+<br><br>
+De manera general un documento JSON se compone de dos estructuras: una colección de pares nombre/valor y una lista ordenada de valores.
