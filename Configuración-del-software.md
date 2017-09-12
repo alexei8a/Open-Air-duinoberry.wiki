@@ -93,7 +93,23 @@ A lo largo del desarrollo de los módulos componentes del _software_ embebido en
 | ----- | ----- |
 | _Express_ | Infraestructura de aplicaciones _web_ _NodeJS_ que proporciona un conjunto sólido de características para las aplicaciones _web_ y móviles. Cuenta con gran variedad de métodos _HTTP_ y un _middleware_  que facilita la creación de aplicaciones |
 | _Socket.io_ |Librería de _NodeJS_ que permite crear aplicaciones en tiempo real para casi todos los navegadores y dispositivos móviles, utilizando diferentes mecanismos y protocolos de transporte |
-| _Jhonny-five_  | _framework: de programación de código abierto utilizado para aplicaciones de robótica e _IoT_, que permite escribir programas para _Arduino_ y _Raspberry_ |
+| _Jhonny-five_  | _Framework: de programación de código abierto utilizado para aplicaciones de robótica e _IoT_, que permite escribir programas para _Arduino_ y _Raspberry_ |
 | _JADE_ |   Motor de plantillas de alto rendimiento, implementado con JavaScript para _NodeJS_ y navegadores. Permite realizar documentos _HTML_ para optimizar las rutas en las aplicaciones _web_  |
 | _Handlebars_  | Motor de plantillas, parecido a _JADE_, que es utilizado para la creación de plantillas de tablas y gráficas. |
 | _Chart.js_ | Generador de  gráficos, basado en JavaScript que simplifica la labor de elaborar diagramas y figuras basadas en datos |
+| _Redis_ | Módulo _NodeJS_ que permite conectar las aplicaciones con las bases de datos de _redis_ |
+| _Express-flash_ | Módulo que habilita la utilización de mensajes emergentes en el navegador, que pueden ser configurados como error, información o éxito |
+| _Crypto_ | Librería que cuenta con diversidad de algoritmos para el cifrado de los datos. Se utiliza para cifrar las contraseñas antes de ser guardadas en la base de datos. También, es usada para descifrar los datos cuando es requerido |
+| _Mongoose_ | Módulo que habilita la conexión de la aplicación con _MongoDB_ y que además permite la creación de modelos para la base de datos|
+| _Express-session_ | Se encarga de gestionar las sesiones abiertas al crear usuarios y hacer _login_ |
+| _Serve-favicon_ | Habilita la utilización de un archivo `.ico` que se usará como icono en el navegador donde se carga la aplicacipón |
+| _Morgan_ | Habilita que se muestren en consola cada una de las solicitudes _GET_ y _POST_ de la _API REST_ |
+| _Body-parser_ | Permite que la aplicación tome datos desde formularios y cuadros que interactúan con el usuario |
+| _Cookie-parser_ | Gestiona las _cookies_ que se crean en cada sesión de usuario |
+| _Path_ | Habilita que la aplicación pueda utilizar rutas de archivos |
+| _Method-override_ | Permite la sobreescritura de métodos. Es útil para la implemenatción de los métodos _PUT_ de la _API REST_ |
+| _Connect-redis_ | Habilita la conexión con las bases de datos _redis_ |
+| _Express-mailer_ | Al ser configurado, permite que la aplicación envíe correos electrónicos |
+| _MQTT_ | Gestiona la comunicación vía _MQTT_ de la aplicación, habilita la conexión con _Mosquitto_ |
+| _Mongodb_ | Habilita la comunicación de la aplicación con las bases de datos de _MongoDB_. La principal diferencia con _Mongoose_ es que _MongoDB_ no permite la creación de modelos de datos |
+| _Moment_ | Facilita el uso y maniṕulación de datos propios de la variable tiempo |
