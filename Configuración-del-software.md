@@ -4,7 +4,8 @@ A continuación se hace una breve explicación de las herramientas ya instaladas
 
 ## Herramientas ##
   - [Herramientas ya instaladas](#herramientas-ya-instaladas)
-  - [Herramientas y módulos a instaladar](#herramientas-y-módulos-a-instalar)
+  - [Herramientas y módulos a instalar](#herramientas-y-módulos-a-instalar)
+  - [_API's_ y lenguajes utilizados para el _front-end_](#api's-y-lenguajes-utilizados-para-el-front-end)
 
 ## Herramientas ya instaladas ##
 
@@ -113,3 +114,5 @@ A lo largo del desarrollo de los módulos componentes del _software_ embebido en
 | _MQTT_ | Gestiona la comunicación vía _MQTT_ de la aplicación, habilita la conexión con _Mosquitto_ |
 | _Mongodb_ | Habilita la comunicación de la aplicación con las bases de datos de _MongoDB_. La principal diferencia con _Mongoose_ es que _MongoDB_ no permite la creación de modelos de datos |
 | _Moment_ | Facilita el uso y maniṕulación de datos propios de la variable tiempo |
+
+### _API's_ y lenguajes utilizados para el _front-end_ s###
