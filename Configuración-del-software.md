@@ -5,7 +5,7 @@ A continuación se hace una breve explicación de las herramientas ya instaladas
 ## Herramientas ##
   - [Herramientas ya instaladas](#herramientas-ya-instaladas)
   - [Herramientas y módulos a instalar](#herramientas-y-módulos-a-instalar)
-  - [_API's_ y lenguajes utilizados para el _front-end_](#api's-y-lenguajes-utilizados-para-el-front-end)
+  - [_API's_ y lenguajes utilizados para el _front-end_](#apis-y-lenguajes-utilizados-para-el-front-end)
 
 ## Herramientas ya instaladas ##
 
