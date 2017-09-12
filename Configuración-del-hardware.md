@@ -77,6 +77,8 @@ Después de haber probado cada uno de los sensores, se procede a hacer la conexi
 
 | Tarjeta _Arduino_ | Sensores conectados | Protocolo de comunicación | Programa cargado en la tarjeta | Esquema de conexión |
 | ----- | ---- | ---- | ---- | ---- |
-| _UNO Wifi_ | _MQ7_, _BMP180_ y _DHT11_ | MQTT |  |  |
-| _UNO Wifi 2_ | _MQ135_, _GP2Y1010AU0F_ y _DHT22_ | MQTT |  |  |
-| _UNO_ | _GPS Neo-6m_ | Comunicación serial |  |  |
+| _UNO Wifi_ | _MQ7_, _BMP180_ y _DHT11_ | MQTT | `CO_DHT11_BMP_MQTT.ino` | `MQ7_DHT11_BMP180.fzz` |
+| _UNO Wifi 2_ | _MQ135_, _GP2Y1010AU0F_ y _DHT22_ | MQTT | `CO2_DHT22_Polvo_MQTT.ino` | `MQ135_DHT22_GPY.fzz` |
+| _UNO_ | _GPS Neo-6m_ | Comunicación serial | `StandardFirmdata` disponible en la librería `Firmdata` | `GPS.fzz` |
+
+
