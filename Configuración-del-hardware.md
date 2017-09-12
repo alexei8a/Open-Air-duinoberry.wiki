@@ -63,3 +63,10 @@ De acuerdo con su [datasheet](https://www.sparkfun.com/datasheets/Sensors/gp2y10
 Para la conexión del sensor y la programación de la _Arduino_ se utilizó el siguiente [tutorial](http://www.instructables.com/id/How-to-Interface-With-Optical-Dust-Sensor/).
 
 ### Sensor _GPS Neo-6m_ ### 
+Este sensor de ubicación geográfica consta de 4 terminales, 2 de ellos para alimentación (5V y GND) y los otros 2 para comunicación serial (Tx y Rx) utilizada para enviar los datos de posicionamiento provenientes de los satélites.
+<br><br>
+La señal de salida del sensor es conectada a un puerto serial de la tarjeta _Arduino_ con el fin de recibir la comunicación para que el programa cargado en la tarjeta tenga acceso a las variables de latitud y longitud.
+<br><br>
+El sistema GPS incorporado en este sensor presenta dificultades para el posicionamiento cuando se prueba en interiores, haciendo necesario que se ubique cerca de las ventanas. Por otra parte, en espacios abiertos el sensor presenta un mejor rendimiento. Para conocer más detalles del módulo sensor puedes visitar su [datasheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf)
+<br><br>
+Para la conexión del sensor se utiliza el siguiente [tutorial](http://www.naylampmechatronics.com/blog/18_Tutorial-M%C3%B3dulo-GPS-con-Arduino.html), pero el código cargado a la _Arduino_ se obtiene de los ejemplos de la librería [**TinyGPS++**](http://arduiniana.org/libraries/tinygpsplus/).
