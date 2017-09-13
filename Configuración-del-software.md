@@ -127,7 +127,7 @@ El diseño _front-end_ del cliente se basa en la interactividad y la respuesta d
 | ----- | ----- |
 | _AJAX_ | Técnica de desarrollo web que es utilizada para la creación de aplicaciones interactivas que son ejecutadas por el cliente. mientras se mantiene una comunicación asíncrona con el servidor |
 | _JQery_ |Librería amplia y versátil de JavaScript que funciona en gran variedad de navegadores y hace que las peticiones _AJAX_ y la manipulación de documentos _HTML_ se haga de manera más sencilla |
-| _HTML_ | Lenguaje estándar a cargo del [**W3C**](https://www.w3.org/) que define la estructura básica y el código necesario para definir el contenido de un sitio _Web_ |
+| _HTML_ | Lenguaje estándar a cargo del [**_W3C_**](https://www.w3.org/) que define la estructura básica y el código necesario para definir el contenido de un sitio _Web_ |
 | _CSS_ | Lenguaje que se utiliza para describir el estilo de un documento _HTML_. Con este lenguaje se diseña el estilo de los diferentes componentes de una página web. |
 | _Bootstrap_ | _Framework_ para _HTML, CSS y JavaScript_ muy popular para el desarrollo de sitios _web_ interactivos y móviles |
 
