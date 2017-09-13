@@ -1,6 +1,11 @@
 Este módulo se encuentra disponible en la carpeta [**/nodeJS/mqtt**](https://github.com/alexei8a/Open-Air-duinoberry/tree/master/nodeJS/mqtt) del repositorio.
 <br><br>
 
+En esta sección se presenta la estructura básica del módulo y las instrucciones para la ejecución y pureba del mismo.
+
+  - [Estructura del módulo](#estructura-del-modulo)
+  - [Ejecución y prueba](#ejecución-y-prueba)
+
 ## Estructura del módulo ##
 La estructura básica de este módulo consta de 3 carpetas y 3 archivos `.js` que se explican a continuación:
 
@@ -41,5 +46,6 @@ También posee 4 funciones (un par de ellas, `encrypt(text)` y `decrypt(text)` s
 <br><br>
 Adicionalmente, en la estructura del archivo se realiza la suscripción de la aplicación a los tópicos _MQTT_ definidos en la configuración de las [_Arduino UNO Wifi_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuraci%C3%B3n-del-hardware#arduino-uno-wifi-1-y-2), lo cual permite recibir los mensajes envíados por ellas. A continuación, realiza la conexión con la base de datos _MongoDB_  y luego de verificar si es necesario o no generar una alerta, se encarga de insertar las nuevas mediciones en la base de datos establecida para cada sensor.
 
+## Ejecución y prueba ##
 
  
