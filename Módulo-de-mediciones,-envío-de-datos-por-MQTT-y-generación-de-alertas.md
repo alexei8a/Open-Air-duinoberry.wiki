@@ -12,7 +12,7 @@ La estructura básica de este módulo consta de 3 carpetas y 3 archivos `.js` qu
 A continuación se enuncian los nombres de las carpetas existentes en este módulo, enunciando su contenido y su aporte al funcionamiento del módulo.
 
 | Carpeta | Contenido y aporte al módulo | 
-| ----- | ---- | ---- | 
+| ----- | ---- |
 | models | archivos `_user.js_`*, `_devices.js_`* y `_sensors.js_`* que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `_app.js_` que se encuentra en la raíz del módulo |  
 | views | archivo `_enail.jade_`** que constituye la plantilla de los correos electrónicos envíados como alertas cuando las mediciones salen de los límites establecidos por el usuario |
