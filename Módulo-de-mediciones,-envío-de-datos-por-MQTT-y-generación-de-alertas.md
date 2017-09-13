@@ -23,5 +23,15 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 
 ### Archivos ###
 
+Los archivos que se encuentran en la carpeta raíz de este módulo se explican a continuación:
+
+| Archivo | Contenido y aporte al módulo | 
+| ----- | ---- |
+| `package.json` | archivo que contiene metadatos del módulo, como el nombre del autor, la licencia, palabras clave, y las dependencias de módulos necesarias para la ejecución del archivo principal `app.js`, entre otras cosas |
+| `package-lock.json` | archivo complementario del `package.json` que facilita la instalación de las mismas versiones de los módulos utilizados en el proyecto cuando se ejecuta un `npm install` |  
+| `app.js`* | archivo principal ejecutable cuando se aplica el comando `node app.js` dentro de la carpeta del módulo |  
+
+(*)
+
 
  
