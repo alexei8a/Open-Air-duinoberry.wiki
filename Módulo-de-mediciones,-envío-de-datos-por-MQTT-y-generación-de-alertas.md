@@ -14,7 +14,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | Carpeta | Contenido y aporte al módulo | 
 | ----- | ---- |
 | models | archivos `user.js`, `devices.js` y `sensors.js`* que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
-| node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `_app.js_` que se encuentra en la raíz del módulo |  
+| node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
 | views | archivo `email.jade`** que constituye la plantilla de los correos electrónicos envíados como alertas cuando las mediciones salen de los límites establecidos por el usuario |
 
 (*) Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
@@ -33,6 +33,13 @@ Los archivos que se encuentran en la carpeta raíz de este módulo se explican a
 
 #### `app.js` ####
 
+Este archivo usa algunos de los módulos descritos en la sub-sección [**Módulos _NodeJS_**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-software#módulos-nodejs) de la Configuración del _Software_.
+<br><br>
+La estructura del archivo contiene los `require` de los diferentes módulos a utilizar, la configuración básica de algunos de ellos como `express-mailer`.
+<br><br>
+También posee 4 funciones (un par de ellas [_encrypt(text)_] y [_decrypt(text)_] se usan para cifrar y descrifrar la contraseña del correo electrónico que se usa para enviar las alertas, otra función [_generateAlert(key,valores)_] se encarga de hacer la comparación de los valores medidos por cada sensor con los límites que establece el usuario dentro de la función y hacer el llamado correspondiente a [_sendMail(sub,data,key)_], que se encarga de enviar el correo electrónico con la alerta requerida).
+<br><br>
+Adicionalmente, en la estructura del archivo se realiza la suscripción de la aplicación a los tópicos _MQTT_ definidos en la configuración de las _Arduino UNO Wifi_, lo cual permite recibir los mensajes envíados por ellas. A continuación, realiza la conexión con la base de datos _MongoDB_  y luego de verificar si es necesario o no generar una alerta, se encarga de insertar las nuevas mediciones en la base de datos establecida para cada sensor.
 
 
  
