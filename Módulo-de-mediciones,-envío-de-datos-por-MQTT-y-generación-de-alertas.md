@@ -1,4 +1,4 @@
-Este módulo se encuentra disponible en la carpeta [**nodeJS/mqtt**](https://github.com/alexei8a/Open-Air-duinoberry/tree/master/nodeJS/mqtt) del repositorio.
+Este módulo se encuentra disponible en la carpeta [**/nodeJS/mqtt**](https://github.com/alexei8a/Open-Air-duinoberry/tree/master/nodeJS/mqtt) del repositorio.
 <br><br>
 
 ## Estructura del módulo ##
