@@ -36,9 +36,9 @@ En esta _URL_ se hacen verificaciones con el fin de asegurar que no existan dupl
 </p>
 
 Esta página da acceso a los usuarios a tres opciones: 
--**Ingresar** 
--**Deseo registrarme**
--**Recordar contraseña**
+- **Ingresar** 
+- **Deseo registrarme**
+- **Recordar contraseña**
 
 <br><br>
 En esta página se puede acceder a la opción **recordar contraseña**
