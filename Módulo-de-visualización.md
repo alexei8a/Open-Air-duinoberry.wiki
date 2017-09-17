@@ -26,7 +26,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 <br><br>
 [**] Archivos que permiten cargar la vista de cada una de las gráficas y una página donde se pueden ver las mediciones recuperadas de la base de datos de _MongoDB_ en formato _JSON_
 <br><br>
-[\*\*\*] El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
+[\*\*\*] Estas plantillas son las encargadas de renderizar las _URL_ donde se cargan las gráficas de las mediciones de los sensores.
 
 ### Archivos ###
 
@@ -42,11 +42,11 @@ Los archivos que se encuentran en la carpeta raíz de este módulo se explican a
 
 Este archivo usa algunos de los módulos descritos en la sub-sección [**Módulos _NodeJS_**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-software#módulos-nodejs) de la Configuración del _Software_.
 <br><br>
-La estructura del archivo contiene los `require` de los diferentes módulos a utilizar, la configuración básica de algunos de ellos como `express-mailer`.
+La estructura del archivo contiene los `require` de los diferentes módulos a utilizar, la configuración básica de algunos de ellos como `mongodb`, `express`, `socket.io`, `handlebars`, y `chart.js`.
 <br><br>
-También posee 4 funciones (un par de ellas, `encrypt(text)` y `decrypt(text)` se usan para cifrar y descrifrar la contraseña del correo electrónico que se usa para enviar las alertas, otra función `generateAlert(key,valores)` se encarga de hacer la comparación de los valores medidos por cada sensor con los límites que establece el usuario dentro de la función y hacer el llamado correspondiente a `sendMail(sub,data,key)`, que se encarga de enviar el correo electrónico con la alerta requerida).
+También posee 7 funciones de la forma `getDataXXX(responseObject)` que se encargan de recuperar los datos de la base de datos de _MongoDB_ y convertirlos en un archivo `.json`. Es importante aclarar que XXX se reemplaza por el nombre del sensor en cada función. 
 <br><br>
-Adicionalmente, en la estructura del archivo se realiza la suscripción de la aplicación a los tópicos _MQTT_ definidos en la configuración de las [_Arduino UNO Wifi_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-hardware#arduino-uno-wifi-1-y-2), lo cual permite recibir los mensajes envíados por ellas. A continuación, realiza la conexión con la base de datos _MongoDB_  y luego de verificar si es necesario o no generar una alerta, se encarga de insertar las nuevas mediciones en la base de datos establecida para cada sensor.
+Además, se establecen las rutas que seguirá la aplicación para publicar los datos recuperados desde la base de datos y el intervalo de actualización de la página _web_ usando _Websockets_.
 
 ## Ejecución y prueba ##
 
