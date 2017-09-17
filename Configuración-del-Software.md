@@ -73,7 +73,7 @@ Para instalar un módulo se ejecuta `npm install nombre_mod --save` reemplazando
 <br><br>
 Cuando se importa un proyecto ya realizado, se deben verificar las depencias, entrando a la carpeta principal del proyecto y ejecutando `npm install`, de esta manera los módulos que están referenciados en el `package.json` son instalados para la ejecución del código.
 <br><br>
-Para más información sobre _NodeJS_ puedes revisar su [documentación](https://nodejs.org/es/docs/)
+Para más información sobre _NodeJS_, puedes revisar su [documentación](https://nodejs.org/es/docs/)
 
 ## Herramientas y módulos a instalar ##
 
