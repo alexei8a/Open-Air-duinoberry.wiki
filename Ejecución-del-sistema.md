@@ -19,6 +19,9 @@ A continuación se muestran algunas maneras de interactuar con la página _web_
 
 ### Usuarios ###
 
+La pantalla inicial de la página _web_ presenta las opciones: Iniciar sesión o Registro de usuarrio nuevo. 
+<br><br>
+En este punto se creará un nuevo usuario dando click a la opción **Registro de usuarrio nuevo**
 
 
 
