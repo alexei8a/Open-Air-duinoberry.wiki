@@ -28,4 +28,11 @@ En cada una de las secciones de esta _Wiki_ se describe de manera detallada cada
 1. [Módulo de visualización](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-visualización)
 1. [Ejecución del sistema](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Ejecución-del-sistema)
 
+Básicamente, el siste se integra mediante la utilización de estos módulos de la siguiente manera:
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/Integraci%C3%B3n%20Airduino.png">
+  <br><br>
+</p>
+
 
