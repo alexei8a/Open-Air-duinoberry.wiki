@@ -22,11 +22,11 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
 | views | archivos `chart.handlebars`, `view.handlebars`** que son cargados en los archivos disponibles dentro de la carpeta `layouts` : `main.handlebars` y `main2.handlebars`***, que constituyen las plantillas para la realización de las gráficas (en tiempo real e históricas respectivamente) de las mediciones realizadas |
 
-(*) Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
+[*] Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
 <br><br>
-(**) El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
+[**] El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
 <br><br>
-(***) El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
+[\*\*\*] El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
 
 ### Archivos ###
 
