@@ -18,7 +18,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 
 | Carpeta | Contenido y aporte al módulo | 
 | ----- | ---- |
-| models | archivos `user.js`, `devices.js` y `sensors.js` [^1^](#1) que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
+| models | archivos `user.js`, `devices.js` y `sensors.js` ^[1^](#1) que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
 | views | archivo `email.jade`** que constituye la plantilla de los correos electrónicos envíados como alertas cuando las mediciones salen de los límites establecidos por el usuario |
 
