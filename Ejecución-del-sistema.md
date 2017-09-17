@@ -83,10 +83,18 @@ En esta página se puede eliminar un dispositivo haciendo click en **Eliminar**.
 
 Al hacer click en **Info** se cargará una nueva página con la información del dispositivo.
 
-
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/show_device.png">
 </p>
+
+En caso de elegir la opción **Editar** se carga un nuevo formulario que se debe llenar con la nueva información del dispositivo.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/edit_device.png">
+</p>
+
+Después de hacer los ajustes y dar click en el botón **Guardar** se carga nuevamente la información del dispositivo con el fin de poder verificar los valores de los campos que han sido editados.
+
 
 ## Sensores ##
 
