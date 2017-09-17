@@ -26,7 +26,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 <br><br>
 [**] Archivos que permiten cargar la vista de cada una de las gráficas y una página donde se pueden ver las mediciones recuperadas de la base de datos de _MongoDB_ en formato _JSON_
 <br><br>
-[\*\*\*] Estas plantillas son las encargadas de renderizar las _URL_ donde se cargan las gráficas de las mediciones de los sensores.
+[\*\*\*] Estas plantillas son las encargadas de renderizar las _URL_ donde se cargan las gráficas de las mediciones de los sensores. Ambos archivos usan el _script_ `moment.js` para la configuración del eje temporal.
 
 ### Archivos ###
 
@@ -50,14 +50,7 @@ Además, se establecen las rutas que seguirá la aplicación para publicar los d
 
 ## Ejecución y prueba ##
 
- Este módulo es bastante sencillo, para ejecutarlo se  hace necesario abrir una **terminal** y acceder a la carpeta del módulo mediante comandos `cd`. Estando en esta carpeta raíz, se ejecuta la instrucción `node app.js` y en la consola se podrá observar un mensaje que anuncia la suscripción a los 6 tópicos.
+Para ejecutar este módulo se debe abrir una **terminal** y acceder a la carpeta del módulo mediante comandos `cd`. Estando en esta carpeta raíz, se ejecuta la instrucción `node app.js` y en la consola se podrá observar que el servidor se encuentra en línea en `192.168.0.77:3300`.
 <br><br>
-A continuación se puede simular el envío de datos mediante otra **terminal** en la que se envía el valor de una medición, siguiendo el formato JSON definido en la configuración de las [_Arduino UNO Wifi_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-hardware#arduino-uno-wifi-1-y-2).
+A continuación se puede acceder desde cualquier dispositivo en la misma red a la dirección _IP_ 192.168.0.77:3300 y allí se podrá acceder al archivo `.json` con las mediciones de cada uno de los sensores, y a las páginas _web_ donde se grafican las mediciones anteriores y las actuales.
 <br><br>
-  La estructura básica de esta instrucción es `mosquitto_pub -h IP_Address -t "topic" -m "mensaje"`, donde IP_Address se reemplaza por la _IP_ del broker _MQTT_, topic se reemplaza por el tópico del sensor a simular y mensaje se reemplaza por el contenido del archivo _JSON_ de las mediciones. Un ejemplo concreto podría ser: `mosquitto_pub -h 192.168.0.77 -t "arduinoUNOWifi/MQ7" -m ""{\"CO\":12}""`.
-<br><br>
-Otra opción para hacer la prueba consiste en conectar una o las dos tarjetas _Arduino UNO Wifi_ para que hagan las mediciones y envíen los valores.
-<br><br>
-En el momento en que cualquier mensaje (simulado o real) sea recibido por el _broker_, se presentará en consola la impresión de la cadena _Mensaje_. Si los valores de las mediciones se salen de los límites definidos en las alertas, se imprimirá en consola el _JSON_ con estas mediciones y se hará el envío del correo pertinente. Posteriormente se ingresará cada una de las mediciones realizadas en la base de datos propia de cada sensor.
-<br><br>
-Estas bases de datos pueden ser verificadas fácilmente usando los comandos de _MongoDB_. Para tal fin se abre una **terminal** en la que se escribe `mongo` para abrir el _shell_ de la base de datos. A continuación se especifica el nombre de la base de datos que se usará, para nuestro caso `use sensores` y finalmente se accede a la colección propia para cada sensor mediante el comando `db.nombre_sensor.find().pretty()` donde nombre_sensor se reemplaza por el nombre del sensor en mayúscula. Un ejemplo concreto sería `db.MQ7.find().pretty()`. De esta manera, se pueden observar en consola los valores de las mediciones recibidas vía _MQTT_.
