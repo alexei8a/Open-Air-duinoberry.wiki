@@ -143,5 +143,11 @@ Después de hacer los ajustes y dar click en el botón **Guardar** se carga nuev
 <br><br>
 Es importante aclarar que la lista de sensores solo puede ser accedida desde la opción **Sensores** que se encuentra disponible en la lista de dispositivos (**Mis dispositivos**).
 
-
 ## Mediciones ##
+
+En la página de inicio después de hacer autentificación en la aplicación, existe la posibilidad de ver las mediciones de los sensores.
+
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/app.png">
+</p>
