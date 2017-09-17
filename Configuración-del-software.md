@@ -3,11 +3,11 @@ La tarjeta _Raspberry Pi 3_ ha sido configurada inicialmente con la instalación
 A continuación se hace una breve explicación de las herramientas ya instaladas y otras que se deben instalar.
 
 ## Herramientas ##
-  - [Herramientas ya instaladas](#herramientas-ya-instaladas)
+  - [Herramientas ya instaladas en la configuración básica](#herramientas-ya-instaladas-en-la-configuración-básica)
   - [Herramientas y módulos a instalar](#herramientas-y-módulos-a-instalar)
   - [_API's_ y lenguajes utilizados para el _front-end_](#apis-y-lenguajes-utilizados-para-el-front-end)
 
-## Herramientas ya instaladas ##
+## Herramientas ya instaladas en la configuración básica ##
 
 En esta sección se hace explican algunos detalles relevantes de las herramientas que se han instalado en la configuración inicial del sistema.
 
