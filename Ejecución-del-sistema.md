@@ -44,7 +44,6 @@ Esta página da acceso a los usuarios a tres opciones:
 
 Si el usuario ingresa correctamente su _email_ se enviará un correo con los datos de acceso de la cuenta.
 
-<br><br>
 
 Cuando el usuario ingresa correctamente sus credenciales en la pantalla de _login_ se accede a la _URL_ principal para el registro de sensores y dispositivos. Así como a las opciones de modificación de contraseña y visualización de las mediciones.
 
