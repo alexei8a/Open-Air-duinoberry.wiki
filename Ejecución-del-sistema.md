@@ -21,7 +21,7 @@ A continuación se muestran algunas maneras de interactuar con la página _web_
 
 La pantalla inicial de la página _web_ presenta las opciones: Iniciar sesión o Registro de usuarrio nuevo. 
 <br><br>
-En este momento se creará un nuevo usuario dando click a la opción **Registro de usuarrio nuevo**
+Inicialmente, se creará un nuevo usuario dando click a la opción **Registro de usuarrio nuevo**
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/signup.png">
@@ -34,6 +34,14 @@ En esta _URL_ se hacen verificaciones con el fin de asegurar que no existan dupl
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/login.png">
   <br><br>
 </p>
+
+Esta página da acceso a los usuarios a tres opciones: 
+-**Ingresar** 
+-**Deseo registrarme**
+-**Recordar contraseña**
+
+<br><br>
+En esta página se puede acceder a la opción **recordar contraseña**
 
 ### Dispositivos ###
 
