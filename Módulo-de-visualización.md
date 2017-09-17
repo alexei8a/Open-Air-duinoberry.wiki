@@ -22,7 +22,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
 | views | archivos `chart.handlebars`, `view.handlebars`** que son cargados en los archivos disponibles dentro de la carpeta `layouts` : `main.handlebars` y `main2.handlebars`***, que constituyen las plantillas para la realización de las gráficas (en tiempo real e históricas respectivamente) de las mediciones realizadas |
 
-[*] Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
+[*] El archivo `favicon.ico` es una imágen que carga en la parte superior izquierda del navegador al carga la aplicación. La carppeta `css` contiene una hoja de estilos para la página. Por su parte, la carpeta `img` contiene algunas imágenes que se cargan en las diferentes vistas de la aplicación. Finalmente, la carpeta `js` contiene dos archivos: `AirChart.js` y `AirChart2.js` que se encargan de recuperar los datos de las mediciones de la _URL_ en la que se almacenan en el archivo `app.js`, configurar las gráficas de cada sensor, hacer las peticiones _AJAX_ necesarias y actualizar la página usando `socket.io` para el manejo de _Websockets_.
 <br><br>
 [**] El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
 <br><br>
