@@ -31,9 +31,8 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 <br><br>
 [\*\*\*]: Estos archivos son los mismos del módulo de [**mediciones, envío de datos por _MQTT_ y generación de alertas**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-mediciones,-envío-de-datos-por-MQTT-y-generación-de-alertas)
 <br><br>
-[\*\*\*\*]: Estas plantillas son las encargadas de renderizar las _URL_ donde se cargan las gráficas de las mediciones de los sensores. Ambos archivos usan el _script_ `moment.js` para la configuración del eje temporal.
-<br><br>
-[\*\*\*\*\* ]:
+[\*\*\*\*]: `gps.js` se encarga de obetener los datos de latitud y longitud del sistema mediante el uso de `johnny-five`. Los metadatos de los sensores son asignados mediante el archivo `metadata.js`. Por su parte, `routes_app.js` y `routes_sensor.js` se encargan de las rutas y los algoritmos para hacer operaciones _CRUD_ con los dispositivos y sensores respectivamente.
+[\*\*\*\*\* ]: 
 
 ### Archivos ###
 
