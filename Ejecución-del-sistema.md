@@ -78,6 +78,15 @@ A continuación, se accede a la lista de dispositivos existentes en la base de d
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/device_list.png">
 </p>
 
+En esta página se puede eliminar un dispositivo haciendo click en **Eliminar**. 
+<br><br>
+
+Al hacer click en **Info** se cargará una nueva página con la información del dispositivo.
+
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/show_device.png">
+</p>
 
 ## Sensores ##
 
