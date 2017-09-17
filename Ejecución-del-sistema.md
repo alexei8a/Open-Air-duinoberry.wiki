@@ -122,5 +122,23 @@ Después de llenar el formulario y dar click en **Aceptar** se accederá a lista
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/sensor_list.png">
 </p>
 
+En esta página se puede eliminar un sensor haciendo click en **Eliminar**. 
+<br><br>
+
+Al hacer click en **Info** se cargará una nueva página con la información del sensor.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/show_sensor.png">
+</p>
+
+En caso de elegir la opción **Editar** se carga un nuevo formulario que se debe llenar con la nueva información del dispositivo.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/edit_sensor.png">
+</p>
+
+Después de hacer los ajustes y dar click en el botón **Guardar** se carga nuevamente la información del sensor con el fin de poder verificar los valores de los campos que han sido editados.
+
+
 
 ## Mediciones ##
