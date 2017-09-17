@@ -106,4 +106,14 @@ Desde la lista de dispositivos, es posible acceder a la creación, eliminación,
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/sensors_home.png">
 </p>
 
+Esta página es exclusiva para cada dispositivo, debido a que cada uno de ellos contará con diferentes sensores.
+<br><br>
+Allí se puede acceder a la creación de sensores al hacer click en **Crear sensor**
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/new_sensor.png">
+</p>
+
+
+
 ## Mediciones ##
