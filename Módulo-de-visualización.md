@@ -24,7 +24,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 
 [*] El archivo `favicon.ico` es una imágen que carga en la parte superior izquierda del navegador al carga la aplicación. La carppeta `css` contiene una hoja de estilos para la página. Por su parte, la carpeta `img` contiene algunas imágenes que se cargan en las diferentes vistas de la aplicación. Finalmente, la carpeta `js` contiene dos archivos: `AirChart.js` y `AirChart2.js` que se encargan de recuperar los datos de las mediciones de la _URL_ en la que se almacenan en el archivo `app.js`, configurar las gráficas de cada sensor, hacer las peticiones _AJAX_ necesarias y actualizar la página usando `socket.io` para el manejo de _Websockets_.
 <br><br>
-[**] El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
+[**] Archivos que permiten cargar la vista de cada una de las gráficas y una página donde se pueden ver las mediciones recuperadas de la base de datos de _MongoDB_ en formato _JSON_
 <br><br>
 [\*\*\*] El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
 
