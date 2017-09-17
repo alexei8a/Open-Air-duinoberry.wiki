@@ -63,7 +63,20 @@ Si la nueva contraseña y su confirmación son iguales, esta modificación del _
 
 Esta sección presenta las opciones disponibles para la creación, modificación, lectura y eliminación de dispositivos en la base de datos.
 <br><br>
+En la _URL_ que da la bienvenida después de hacer _login_ se puede acceder a la creación de sensores y se cargará la siguiente página.
 
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/new_device.png">
+</p>
+
+Allí, se llena el formulario con el nombre y el tipo de comunicación del dispositivo.
+<br><br>
+A continuación, se accede a la lista de dispositivos existentes en la base de datos.
+
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/device_list.png">
+</p>
 
 
 ## Sensores ##
