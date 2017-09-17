@@ -136,7 +136,7 @@ Esquema de conexión para los sensores _MQ7_, _DHT11_ y  _BMP180_.
 
 Esquema de conexión para los sensores _MQ135_, _DHT22_ y  _GP2Y1010AU0F_.
 <p align="center">
-  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/MQ135_DHT22_GPY_bb.jpg">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/MQ135_DHT22_GPY_bb.png">
   <br><br>
 </p>
 
