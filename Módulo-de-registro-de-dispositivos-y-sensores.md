@@ -43,6 +43,7 @@ Los archivos que se encuentran en la carpeta raíz de este módulo se explican a
 | ----- | ---- |
 | `package.json` | archivo que contiene metadatos del módulo, como el nombre del autor, la licencia, palabras clave, y las dependencias de módulos necesarias para la ejecución del archivo principal `app.js`, entre otras cosas |
 | `package-lock.json` | archivo complementario del `package.json` que facilita la instalación de las mismas versiones de los módulos utilizados en el proyecto cuando se ejecuta un `npm install` |  
+| `realtime.json` | archivo que configura el uso de `socket.io` para la conexión y actuialización de la base de datos en tiempo real|  
 | [`app.js`](#appjs) | archivo principal ejecutable cuando se aplica el comando `node app.js` dentro de la carpeta del módulo |  
 
 #### `app.js` ####
