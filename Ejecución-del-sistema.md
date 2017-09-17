@@ -94,9 +94,16 @@ En caso de elegir la opción **Editar** se carga un nuevo formulario que se debe
 </p>
 
 Después de hacer los ajustes y dar click en el botón **Guardar** se carga nuevamente la información del dispositivo con el fin de poder verificar los valores de los campos que han sido editados.
+<br><br>
 
+La lista de dispositivos puede ser accedida nuevamente haciendo click en **Mis dispositivos** en la parte superior derecha de la página _web_.
 
 ## Sensores ##
 
+Desde la lista de dispositivos, es posible acceder a la creación, eliminación, lectura y edición de sensores. Al hacer click en el **Sensores** se cargará la página principal de este procedimiento.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/sensors_home.png">
+</p>
 
 ## Mediciones ##
