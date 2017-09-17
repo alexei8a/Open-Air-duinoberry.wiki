@@ -47,7 +47,7 @@ Si todo funciona correctamente, verás como tu **mensaje** será visible en la t
 
 
 ### _MongoDB_ ### 
-En este punto, los datos provenientes de los sensores, han llegado a la _Raspberry_ vía _MQTT_, y se hace necesario almacenarlos en una base de datos que  pueda ser accedida por las aplicaciones que integran los datos.
+En este punto, los datos provenientes de los sensores llegan a la _Raspberry_ vía _MQTT_, y se hace necesario almacenarlos en una base de datos que  pueda ser accedida por las aplicaciones que integran los datos.
 Para la selección de esta base de datos, se usa el criterio de tecnología libre que se ha aplicado en todo el proyecto. De esta manera, se elige una base de datos NoSQL (_Not Only SQL_)  que permite un enfoque hacia la gestión de datos y el diseño de base de datos de utilidad para conjuntos de datos distribuidos, como los provenientes de los sensores.
 <br><br>
 Por tal motivo, se selecciona la herramienta _MongoDB_, que en lugar de guardar los datos en tablas como se hace en las base de datos relacionales, MongoDB guarda estructuras de datos en documentos similares a _JSON_, facilitando la integración de los datos en aplicaciones de manera rápida.
