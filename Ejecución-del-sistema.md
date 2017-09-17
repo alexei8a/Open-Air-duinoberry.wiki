@@ -21,13 +21,19 @@ A continuación se muestran algunas maneras de interactuar con la página _web_
 
 La pantalla inicial de la página _web_ presenta las opciones: Iniciar sesión o Registro de usuarrio nuevo. 
 <br><br>
-En este punto se creará un nuevo usuario dando click a la opción **Registro de usuarrio nuevo**
+En este momento se creará un nuevo usuario dando click a la opción **Registro de usuarrio nuevo**
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/signup.png">
   <br><br>
 </p>
 
+En esta _URL_ se hacen verificaciones con el fin de asegurar que no existan duplicados de usuario ni correo electrónico en la base de datos. También, con el uso de una expresión regular se asegua que el correo electrónico ingresado tenga la estructura básica de un _e-mail_. Además, se verifica que la contraseña y su confirmación coincidan. En el caso en que no se cumpla con alguna de las condiciones necesarias para la creación de un nuevo usuario, un mensaje _flash_ aparecerá en pantalla indicando al usuario el problema ocurrido. Po otra parte, cuando se crea el usuario correctamente se accede a la página de _login_.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/login.png">
+  <br><br>
+</p>
 
 ### Dispositivos ###
 
