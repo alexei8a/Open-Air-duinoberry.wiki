@@ -65,4 +65,9 @@ En el momento en que cualquier mensaje (simulado o real) sea recibido por el _br
 <br><br>
 Estas bases de datos pueden ser verificadas fácilmente usando los comandos de _MongoDB_. Para tal fin se abre una **terminal** en la que se escribe `mongo` para abrir el _shell_ de la base de datos. A continuación se especifica el nombre de la base de datos que se usará, para nuestro caso `use sensores` y finalmente se accede a la colección propia para cada sensor mediante el comando `db.nombre_sensor.find().pretty()` donde nombre_sensor se reemplaza por el nombre del sensor en mayúscula. Un ejemplo concreto sería `db.MQ7.find().pretty()`. De esta manera, se pueden observar en consola los valores de las mediciones recibidas vía _MQTT_.
 
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/mq7_find.png">
+  <br><br>
+</p>
+
 
