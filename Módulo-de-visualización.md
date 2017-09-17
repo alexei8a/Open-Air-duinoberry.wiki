@@ -25,6 +25,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 (*) Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
 <br><br>
 (**) El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
+<br><br>
 (***) El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
 
 ### Archivos ###
