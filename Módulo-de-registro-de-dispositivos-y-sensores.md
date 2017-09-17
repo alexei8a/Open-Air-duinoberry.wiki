@@ -29,7 +29,8 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 <br><br>
 [**] 
 <br><br>
-[\*\*\*] Estas plantillas son las encargadas de renderizar las _URL_ donde se cargan las gráficas de las mediciones de los sensores. Ambos archivos usan el _script_ `moment.js` para la configuración del eje temporal.
+[\*\*\*]: Estos archivos son los mismos del módulo de [**mediciones, envío de datos por _MQTT_ y generación de alertas**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-mediciones,-envío-de-datos-por-MQTT-y-generación-de-alertas)
+[\*\*\*]: Estas plantillas son las encargadas de renderizar las _URL_ donde se cargan las gráficas de las mediciones de los sensores. Ambos archivos usan el _script_ `moment.js` para la configuración del eje temporal.
 
 ### Archivos ###
 
