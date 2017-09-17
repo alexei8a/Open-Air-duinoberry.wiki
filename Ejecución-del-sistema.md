@@ -4,3 +4,24 @@ Es importante aclarar que cada módulo se iniciará desde una **terminal** difer
 <br><br>
 En este momento, puede dirigirse a la _IP_ **192.168.0.77:9090** desde cualquier navegador de cualquier dispositivo conectado a la red local.
 <br><br>
+A continuación se muestran algunas maneras de interactuar con la página _web_
+
+  - [Usuarios](#usuarios)
+  - [Dispositivos](#dispositivos)
+  - [Sensores](#sensores)
+  - [Mediciones](#mediciones)
+
+
+### Usuarios ###
+
+
+
+
+
+### Dispositivos ###
+
+
+### Sensores ###
+
+
+### Mediciones ###
