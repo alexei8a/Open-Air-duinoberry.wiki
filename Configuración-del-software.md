@@ -39,7 +39,12 @@ Por otra parte el comando para quien publica es: `mosquitto_pub -h IP_Address -t
 <br><br>
 El valor de IP_Address debe ser reemplazado por la dirección del _host_ al cual se comunicará _Mosquitto_
 <br><br>
-Si todo funciona correctamente, verás como la palabra **mensaje** será visible en la terminal del suscriptor.
+Si todo funciona correctamente, verás como tu **mensaje** será visible en la terminal del suscriptor.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/raspi2raspi.png">
+</p>
+
 
 ### _MongoDB_ ### 
 En este punto, los datos provenientes de los sensores, han llegado a la _Raspberry_ vía _MQTT_, y se hace necesario almacenarlos en una base de datos que  pueda ser accedida por las aplicaciones que integran los datos.
