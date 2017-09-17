@@ -28,7 +28,7 @@ Inicialmente, se creará un nuevo usuario dando click a la opción **Registro de
   <br><br>
 </p>
 
-En esta _URL_ se hacen verificaciones con el fin de asegurar que no existan duplicados de usuario ni correo electrónico en la base de datos. También, con el uso de una expresión regular se asegua que el correo electrónico ingresado tenga la estructura básica de un _e-mail_. Además, se verifica que la contraseña y su confirmación coincidan. En el caso en que no se cumpla con alguna de las condiciones necesarias para la creación de un nuevo usuario, un mensaje _flash_ aparecerá en pantalla indicando al usuario el problema ocurrido. Po otra parte, cuando se crea el usuario correctamente se accede a la página de _login_.
+En esta _URL_ se hacen verificaciones con el fin de asegurar que no existan duplicados de usuario ni correo electrónico en la base de datos. También, con el uso de una expresión regular se asegua que el correo electrónico ingresado tenga la estructura básica de un _e-mail_. Además, se verifica que la contraseña y su confirmación coincidan. En el caso en que no se cumpla con alguna de las condiciones necesarias para la creación de un nuevo usuario, un mensaje _flash_ aparecerá en pantalla indicando al usuario el problema ocurrido. Por otra parte, cuando se crea el usuario correctamente se accede a la página de _login_. Adicionalmente, la aplicación envía un correo electrónico de bienvenida al usuario nuevo.
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/login.png">
@@ -36,12 +36,17 @@ En esta _URL_ se hacen verificaciones con el fin de asegurar que no existan dupl
 </p>
 
 Esta página da acceso a los usuarios a tres opciones: 
-- **Ingresar** 
-- **Deseo registrarme**
-- **Recordar contraseña**
+- **Ingresar**: En caso de llenar el formaulario requerido con una combinación de usuario y contraseña que se encuentre guardada en la base de datos, se accederá a la siguiente página. En caso contrario, se avisará al usuario del error mediante la aparición de mensajes _flash_ en el navegador.
+- **Deseo registrarme**: Se hace un retorno a la página de _login_
+- **Recordar contraseña**: Esta opción permite al usuario, mediante el ingreso de su _email_, la recuperación de sus datos de inicio de sesión.
 
-<br><br>
-En esta página se puede acceder a la opción **recordar contraseña**
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/password.png">
+  <br><br>
+</p>
+
+Si el usuario ingresa correctamente su _email_ se enviará un correo con los datos de acceso de la cuenta.
+
 
 ### Dispositivos ###
 
