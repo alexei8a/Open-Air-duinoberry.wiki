@@ -22,16 +22,18 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
 | views | archivos `.jade`** que se distribuyen en diferentes carpetas y son los encargados de la renderización de la página en sus diferentes rutas |
 | models | archivos `user.js`, `devices.js` y `sensors.js`\*\*\* que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
-| app | contiene los archivos `gps.js`, `metadata.js`, `routes_app.js` y `routes_sensor.js` que se encargan de la configuración de variables y rutas que se cargan en el archivo `app.js` |  
-| middlewares | en su interior se encuentran los archivos `session.js`, `find_device.js`, `find_sensor.js`, `device_permission.js` y `sensor_permission.js` que son encargados de gestionar las sesiones, las búsquedas de dispositivos y sensores y los permisos para edición de los mismos |
+| app | contiene los archivos `gps.js`, `metadata.js`, `routes_app.js` y `routes_sensor.js`\*\*\*\* que se encargan de la configuración de variables y rutas que se cargan en el archivo `app.js` |  
+| middlewares | en su interior se encuentran los archivos `session.js`, `find_device.js`, `find_sensor.js`, `device_permission.js` y `sensor_permission.js`\*\*\*\*\* que son encargados de gestionar las sesiones, las búsquedas de dispositivos y sensores y los permisos para edición de los mismos |
 
-[*] El archivo `favicon.ico` es una imágen que carga en la parte superior izquierda del navegador al carga la aplicación. La carppeta `css` contiene una hoja de estilos para la página. Por su parte, la carpeta `img` contiene algunas imágenes que se cargan en las diferentes vistas de la aplicación. Finalmente, la carpeta `js` contiene dos archivos: `AirChart.js` y `AirChart2.js` que se encargan de recuperar los datos de las mediciones de la _URL_ en la que se almacenan en el archivo `app.js`, configurar las gráficas de cada sensor, hacer las peticiones _AJAX_ necesarias y actualizar la página usando `socket.io` para el manejo de _Websockets_.
+[*]: El archivo `favicon.ico` es una imágen que carga en la parte superior izquierda del navegador al carga la aplicación. La carppeta `css` contiene una hoja de estilos para la página. Por su parte, la carpeta `img` contiene algunas imágenes que se cargan en las diferentes vistas de la aplicación. Finalmente, la carpeta `js` contiene el archivo `client.js`que se encarga de manejar el tiempo real de la aplicación en cuanto a la conexión de usuarios y actualización de dispositivos y sensores.
 <br><br>
-[**] 
+[**]: Estas plantillas son las encargadas de renderizar las diferentes _URL_ que se cargan en las rutas de la aplicación.
 <br><br>
 [\*\*\*]: Estos archivos son los mismos del módulo de [**mediciones, envío de datos por _MQTT_ y generación de alertas**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-mediciones,-envío-de-datos-por-MQTT-y-generación-de-alertas)
 <br><br>
 [\*\*\*\*]: Estas plantillas son las encargadas de renderizar las _URL_ donde se cargan las gráficas de las mediciones de los sensores. Ambos archivos usan el _script_ `moment.js` para la configuración del eje temporal.
+<br><br>
+[\*\*\*\*\* ]:
 
 ### Archivos ###
 
