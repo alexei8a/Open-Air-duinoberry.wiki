@@ -17,7 +17,7 @@ A continuación se muestran algunas maneras de interactuar con la página _web_
   - [Mediciones](#mediciones)
 
 
-### Usuarios ###
+## Usuarios ##
 
 La pantalla inicial de la página _web_ presenta las opciones: Iniciar sesión o Registro de usuarrio nuevo. 
 <br><br>
@@ -59,14 +59,14 @@ En esta _URL_ se puede modificar la contraseña al hacer click en **Cambiar cont
 
 Si la nueva contraseña y su confirmación son iguales, esta modificación del _password_ es almacenada en la base de datos y se muestra un mensaje _flash_ al usuario donde dice que el proceso se hizo con éxito.
 
-### Dispositivos ###
+## Dispositivos ##
 
 Esta sección presenta las opciones disponibles para la creación, modificación, lectura y eliminación de dispositivos en la base de datos.
 <br><br>
 
 
 
-### Sensores ###
+## Sensores ##
 
 
-### Mediciones ###
+## Mediciones ##
