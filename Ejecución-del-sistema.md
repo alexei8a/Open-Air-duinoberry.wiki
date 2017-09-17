@@ -147,7 +147,41 @@ Es importante aclarar que la lista de sensores solo puede ser accedida desde la 
 
 En la página de inicio después de hacer autentificación en la aplicación, existe la posibilidad de ver las mediciones de los sensores.
 
-
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/app.png">
+</p>
+A esta _URL_ se accede en cualquier momento al seleccionar la opción **Inicio** en la parte superior de la página.
+<br><br>
+Allí seleccionamos la opción **Ver mediciones** y cargará la siguiente página.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/measures.png">
+</p>
+
+En esta sección puedes elegir 3 opciones que son: ver los archivos `.json` con los datos medidos, las gráficas históricas de las mediciones y las gráficas de las mediciones actuales.
+<br><br>
+Al seleccionar la opción de ver los `.json` cargará la siguiente página.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/visualiza_home.png">
+</p>
+En esta _URL_ se puede acceder a los datos de cada sensor en formato `.json` haciendo click sobre el nombre del sensor que se desea ver.
+<br><br>
+Esta página también permite el acceso a las mediciones históricas y las mediciones actuales al hacer click en las opciones correspondientes.
+<br><br>
+Si se selecciona la opción **Mediciones anteriores** en la página de los archivos `.json` o la opción **Ver mediciones anteriores** en el menú inicial de las mediciones, se obtendrá la siguiente respuesta.
+<br><br>
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/before_measure.png">
+</p>
+
+En esta página se observa un mapa con la ubicación del sistema de medición y 7 gráficas con los datos provenientes de los sensores. Dichas gráficas muestran los valores de cada uno de los puntos medidos al ubicar el _mouse_ sobre ellos. También, se permite dejar de ver algunas de las mediciones al hacer click sobre el nombre de la serie graficada.
+<br><br>
+Esta _URL_ cuenta también con un botón para refrescarla y una opción para regresar al menú anterior.
+<br><br>
+En caso de seleccionar la opción **Mediciones actuales** en la página de los archivos `.json` o la opción **Ver mediciones actuales** en el menú inicial de las mediciones, se obtendrá la siguiente respuesta.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/new_measure.png">
 </p>
