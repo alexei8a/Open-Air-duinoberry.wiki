@@ -22,7 +22,9 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
 | views | archivo `email.jade`** que constituye la plantilla de los correos electrónicos envíados como alertas cuando las mediciones salen de los límites establecidos por el usuario |
 
-
+[^nota1]: Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
+<br><br>
+(**) El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
 
 ### Archivos ###
 
@@ -59,6 +61,3 @@ En el momento en que cualquier mensaje (simulado o real) sea recibido por el _br
 Estas bases de datos pueden ser verificadas fácilmente usando los comandos de _MongoDB_. Para tal fin se abre una **terminal** en la que se escribe `mongo` para abrir el _shell_ de la base de datos. A continuación se especifica el nombre de la base de datos que se usará, para nuestro caso `use sensores` y finalmente se accede a la colección propia para cada sensor mediante el comando `db.nombre_sensor.find().pretty()` donde nombre_sensor se reemplaza por el nombre del sensor en mayúscula. Un ejemplo concreto sería `db.MQ7.find().pretty()`. De esta manera, se pueden observar en consola los valores de las mediciones recibidas vía _MQTT_.
 
 
-[^nota1]: Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
-<br><br>
-(**) El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
