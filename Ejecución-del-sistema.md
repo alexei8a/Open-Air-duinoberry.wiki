@@ -173,7 +173,7 @@ Si se selecciona la opción **Mediciones anteriores** en la página de los archi
 <br><br>
 
 <p align="center">
-  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/before_measure.png">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/before_measures.png">
 </p>
 
 En esta página se observa un mapa con la ubicación del sistema de medición y 7 gráficas con los datos provenientes de los sensores. Dichas gráficas muestran los valores de cada uno de los puntos medidos al ubicar el _mouse_ sobre ellos. También, se permite dejar de ver algunas de las mediciones al hacer click sobre el nombre de la serie graficada.
@@ -183,5 +183,9 @@ Esta _URL_ cuenta también con un botón para refrescarla y una opción para reg
 En caso de seleccionar la opción **Mediciones actuales** en la página de los archivos `.json` o la opción **Ver mediciones actuales** en el menú inicial de las mediciones, se obtendrá la siguiente respuesta.
 
 <p align="center">
-  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/new_measure.png">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/new_measures.png">
 </p>
+
+Esta página se cargará automáticamente cada 30 segundos y graficará las mediciones recibidas desde el momento en que se abrió. En caso de dar click en el botón **Refresh** de la parte central inferior se reiniciará el proceso de graficación de las mediciones.
+<br><br>
+Para observar cambios en esta página, es necesario tener conectados los dispositivos y sensores con el fin de éstos hagan el envío de los datos vía _MQTT_.
