@@ -33,9 +33,9 @@ Este broker, cuenta principalmente con dos métodos `mosqutto_sub`, que se utili
 <br><br>
 Con el fin de probar la conexión de la _Raspberry_ con _Mosquitto_ se hace una prueba abriendo dos terminales, uno de ellos será el suscriptor a un tópico específico y el otro publicará un mensaje en el tópico en cuestión.
 <br><br>
-El comando del suscriptor será: `mosquitto_sub -t topic`
+El comando del suscriptor será: `mosquitto_sub -t "topic"`
 <br><br>
-Por otra parte el comando para quien publica es: `mosquitto_pub -h IP_Address -t topic -m "mensaje"`
+Por otra parte el comando para quien publica es: `mosquitto_pub -h IP_Address -t "topic" -m "mensaje"`
 <br><br>
 El valor de IP_Address debe ser reemplazado por la dirección del _host_ al cual se comunicará _Mosquitto_
 <br><br>
