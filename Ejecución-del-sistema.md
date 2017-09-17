@@ -114,6 +114,13 @@ Allí se puede acceder a la creación de sensores al hacer click en **Crear sens
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/new_sensor.png">
 </p>
 
+Esta _URL_ presenta un formulario con los datos principales de cada sensor. Los metadatos asociados a cada uno de los sensores, son cargados automáticamente de acuerdo al nombre seleccionado.
+<br><br>
+Después de llenar el formulario y dar click en **Aceptar** se accederá a lista de sensores para el dispositivo en el que se encuentra el usuario.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/sensor_list.png">
+</p>
 
 
 ## Mediciones ##
