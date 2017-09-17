@@ -49,7 +49,12 @@ Adicionalmente, en la estructura del archivo se realiza la suscripción de la ap
 ## Ejecución y prueba ##
 
  Este módulo es bastante sencillo, para ejecutarlo se  hace necesario abrir una **terminal** y acceder a la carpeta del módulo mediante comandos `cd`. Estando en esta carpeta raíz, se ejecuta la instrucción `node app.js` y en la consola se podrá observar un mensaje que anuncia la suscripción a los 6 tópicos.
-<br><br>
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/mqtt-terminal.png">
+  <br><br>
+</p>
+
 A continuación se puede simular el envío de datos mediante otra **terminal** en la que se envía el valor de una medición, siguiendo el formato JSON definido en la configuración de las [_Arduino UNO Wifi_](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-hardware#arduino-uno-wifi-1-y-2).
 <br><br>
   La estructura básica de esta instrucción es `mosquitto_pub -h IP_Address -t "topic" -m "mensaje"`, donde IP_Address se reemplaza por la _IP_ del broker _MQTT_, topic se reemplaza por el tópico del sensor a simular y mensaje se reemplaza por el contenido del archivo _JSON_ de las mediciones. Un ejemplo concreto podría ser: `mosquitto_pub -h 192.168.0.77 -t "arduinoUNOWifi/MQ7" -m ""{\"CO\":12}""`.
