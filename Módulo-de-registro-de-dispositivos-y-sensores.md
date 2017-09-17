@@ -23,7 +23,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | views | archivos `.jade`** que se distribuyen en diferentes carpetas y son los encargados de la renderización de la página en sus diferentes rutas |
 | models | archivos `user.js`, `devices.js` y `sensors.js`\*\*\* que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
 | app | contiene los archivos `gps.js`, `metadata.js`, `routes_app.js` y `routes_sensor.js`\*\*\*\* que se encargan de la configuración de variables y rutas que se cargan en el archivo `app.js` |  
-| middlewares | en su interior se encuentran los archivos `session.js`, `find_device.js`, `find_sensor.js`, `device_permission.js` y `sensor_permission.js`\*\*\*\*\* que son encargados de gestionar las sesiones, las búsquedas de dispositivos y sensores y los permisos para edición de los mismos |
+| middlewares | en su interior se encuentran los archivos `session.js`, `find_device.js`, `find_sensor.js`, `device_permission.js` y `sensor_permission.js`\*\*\*\*\* que permiten controlan el acceso a la aplicación y habilitan las operaciones de acceso y modificación de dispositivos y sensores |
 
 [*]: El archivo `favicon.ico` es una imágen que carga en la parte superior izquierda del navegador al carga la aplicación. La carppeta `css` contiene una hoja de estilos para la página. Por su parte, la carpeta `img` contiene algunas imágenes que se cargan en las diferentes vistas de la aplicación. Finalmente, la carpeta `js` contiene el archivo `client.js`que se encarga de manejar el tiempo real de la aplicación en cuanto a la conexión de usuarios y actualización de dispositivos y sensores.
 <br><br>
@@ -31,8 +31,9 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 <br><br>
 [\*\*\*]: Estos archivos son los mismos del módulo de [**mediciones, envío de datos por _MQTT_ y generación de alertas**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-mediciones,-envío-de-datos-por-MQTT-y-generación-de-alertas)
 <br><br>
-[\*\*\*\*]: `gps.js` se encarga de obetener los datos de latitud y longitud del sistema mediante el uso de `johnny-five`. Los metadatos de los sensores son asignados mediante el archivo `metadata.js`. Por su parte, `routes_app.js` y `routes_sensor.js` se encargan de las rutas y los algoritmos para hacer operaciones _CRUD_ con los dispositivos y sensores respectivamente.
-[\*\*\*\*\* ]: 
+[\*\*\*\*]: El archivo `gps.js` se encarga de obetener los datos de latitud y longitud del sistema mediante el uso de `johnny-five`. Los metadatos de los sensores son asignados mediante el archivo `metadata.js`. Por su parte, `routes_app.js` y `routes_sensor.js` se encargan de las rutas y los algoritmos para hacer operaciones _CRUD_ con los dispositivos y sensores respectivamente.
+<br><br>
+[\*\*\*\*\* ]: Estos archivos se encargan de gestionar las sesiones, las búsquedas de dispositivos y sensores y los permisos para edición de los mismos.
 
 ### Archivos ###
 
