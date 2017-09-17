@@ -51,6 +51,15 @@ Además, se establecen las rutas que seguirá la aplicación para publicar los d
 ## Ejecución y prueba ##
 
 Para ejecutar este módulo se debe abrir una **terminal** y acceder a la carpeta del módulo mediante comandos `cd`. Estando en esta carpeta raíz, se ejecuta la instrucción `node app.js` y en la consola se podrá observar que el servidor se encuentra en línea en `192.168.0.77:3300`.
-<br><br>
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/api-terminal.png">
+  <br><br>
+</p>
+
 A continuación se puede acceder desde cualquier dispositivo en la misma red a la dirección _IP_ 192.168.0.77:3300 y allí se podrá acceder al archivo `.json` con las mediciones de cada uno de los sensores, y a las páginas _web_ donde se grafican las mediciones anteriores y las actuales.
-<br><br>
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/visualiza_home.png">
+  <br><br>
+</p>
