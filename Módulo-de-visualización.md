@@ -7,7 +7,7 @@ En esta sección se presenta la estructura básica del módulo y las instruccion
   - [Ejecución y prueba](#ejecución-y-prueba)
 
 ## Estructura del módulo ##
-La estructura básica de este módulo consta de 3 carpetas y 3 archivos `.js` que se explican a continuación:
+La estructura básica de este módulo consta de 3 carpetas y 3 archivos que se explican a continuación:
 
   - [Carpetas](#carpetas)
   - [Archivos](#archivos)
