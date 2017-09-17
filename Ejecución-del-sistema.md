@@ -23,7 +23,10 @@ La pantalla inicial de la página _web_ presenta las opciones: Iniciar sesión o
 <br><br>
 En este punto se creará un nuevo usuario dando click a la opción **Registro de usuarrio nuevo**
 
-
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/signup.png">
+  <br><br>
+</p>
 
 
 ### Dispositivos ###
