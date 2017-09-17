@@ -48,17 +48,17 @@ Los archivos que se encuentran en la carpeta raíz de este módulo se explican a
 
 #### `app.js` ####
 
-Este archivo usa algunos de los módulos descritos en la sub-sección [**Módulos _NodeJS_**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-software#módulos-nodejs) de la Configuración del _Software_.
+Este archivo usa algunos de los módulos descritos en la sub-sección [**Módulos _NodeJS_**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Configuración-del-software#módulos-nodejs) de la Configuración del _Software_. 
 <br><br>
-La estructura del archivo contiene los `require` de los diferentes módulos a utilizar, la configuración básica de algunos de ellos como `mongodb`, `express`, `socket.io`, `handlebars`, y `chart.js`.
+La estructura del archivo contiene los `require` de los diferentes módulos a utilizar, la configuración básica de algunos de ellos como `mongoose`, `express`, `socket.io`, `jade`, `express-flash`, `crypto`, `express-mailer`, entre otros. Adicionalmente se hace `require` de otros archivos `.js` que se encuentran en la estructura del proyecto.
 <br><br>
-También posee 7 funciones de la forma `getDataXXX(responseObject)` que se encargan de recuperar los datos de la base de datos de _MongoDB_ y convertirlos en un archivo `.json`. Es importante aclarar que XXX se reemplaza por el nombre del sensor en cada función. 
+También posee funciones como `encrypt(text)` y `decrypt(text)` que se usan para cifrar y descrifrar la contraseña del correo electrónico, tanto del usuario como del administrador del sistema. 
 <br><br>
-Además, se establecen las rutas que seguirá la aplicación para publicar los datos recuperados desde la base de datos y el intervalo de actualización de la página _web_ usando _Websockets_.
+Además, se establecen las rutas que seguirá la aplicación para la creación, lectura, edición y eliminación de usuarios, dispositivos y sensores.
 
 ## Ejecución y prueba ##
 
-Para ejecutar este módulo se debe abrir una **terminal** y acceder a la carpeta del módulo mediante comandos `cd`. Estando en esta carpeta raíz, se ejecuta la instrucción `node app.js` y en la consola se podrá observar que el servidor se encuentra en línea en `192.168.0.77:3300`.
+Para ejecutar este módulo se debe abrir una **terminal** y acceder a la carpeta del módulo mediante comandos `cd`. Estando en esta carpeta raíz, se ejecuta la instrucción `node app.js` y en la consola se podrá observar que el servidor se encuentra en línea en `192.168.0.77:9090`.
 <br><br>
-A continuación se puede acceder desde cualquier dispositivo en la misma red a la dirección _IP_ 192.168.0.77:3300 y allí se podrá acceder al archivo `.json` con las mediciones de cada uno de los sensores, y a las páginas _web_ donde se grafican las mediciones anteriores y las actuales.
+A continuación se puede acceder desde cualquier dispositivo en la misma red a la dirección _IP_ 192.168.0.77:9090 y allí se podrá interactuar con la página _web_.
 <br><br>
