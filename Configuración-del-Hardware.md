@@ -104,7 +104,11 @@ Los programas de _Arduino_ y los esquemas de conexión de _Fritzing_ se encuentr
 Esta tarjeta de desarrollo tiene conectado únicamente el _GPS_ y se comunicará con la _Raspberry Pi 3_ mediante la comunicación serial propia del cable _USB_. 
 <br><br>
 El esquema de conexión `GPS.fzz` se encuentra dispobile en la carpeta **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry)
-<br><br>
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/GPS_bb.png">
+</p>
+
 La tarjeta _Arduino_ es programada con el _sketch_ `StandardFirmdata` disponible en la librería `Firmdata` del _Arduino IDE_. Se utiliza este programa para que esta tarjeta se comunique con la _Raspberry_ mediante un código escrito en _NodeJS_ que utiliza _Jhonny-five_ para adquirir los datos y hacer su procesamiento.
 <br><br>
 Para hacer una prueba inicial se utiliza el siguiente [tutorial](http://johnny-five.io/news/johnny-five-gps-class/) con el fin de adquirir los datos de latitud y longitud del sistema, que serán cargados en el servidor.
