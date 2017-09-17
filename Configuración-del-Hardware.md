@@ -127,6 +127,20 @@ En cada una de estas tarjetas se conectan 3 sensores, con el fin de utilizar un 
 <br><br>
 Los diagramas de conexión `MQ7_DHT11_BMP180.fzz` y `MQ135_DHT22_GPY.fzz` se encuentran disponibles en la carpeta [**Fritzing**](https://github.com/alexei8a/Open-Air-duinoberry/tree/master/Fritzing) del repositorio. De igual manera, los códigos _Arduino_  correspondientes: `CO_DHT11_BMP_MQTT.ino`  y  `CO2_DHT22_Polvo_MQTT.ino` se pueden encontrar en la carpeta [**Arduino**](https://github.com/alexei8a/Open-Air-duinoberry/tree/master/Arduino) del mismo repositorio.
 <br><br>
+Esquema de conexión para los sensores _MQ7_, _DHT11_ y  _BMP180_.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/MQ7_DHT11_BMP180_bb.png">
+  <br><br>
+</p>
+
+Esquema de conexión para los sensores _MQ135_, _DHT22_ y  _GP2Y1010AU0F_.
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/MQ135_DHT22_GPY_bb.png">
+  <br><br>
+</p>
+
+
 Las mediciones de cada uno de los sensores son enviadas por el protocolo _MQTT_ hacia el **broker** cada 30 segundos. Sin embargo, este tiempo puede ser modificado fácilmente al cambiar el valor del _delay_ en los códigos _Arduino_
 
 ### JSON ###
