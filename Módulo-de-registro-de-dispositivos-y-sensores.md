@@ -69,7 +69,7 @@ Para ejecutar este módulo se debe abrir una **terminal** y acceder a la carpeta
 A continuación se puede acceder desde cualquier dispositivo en la misma red a la dirección _IP_ 192.168.0.77:9090 y allí se podrá interactuar con la página _web_.
 
 <p align="center">
-  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/sensores-terminal.png">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/home.png">
   <br><br>
 </p>
 
