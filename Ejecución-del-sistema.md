@@ -131,6 +131,8 @@ Al hacer click en **Info** se cargará una nueva página con la información del
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/show_sensor.png">
 </p>
 
+Para regresar a la lista de sensores, puedes dar click en **Ver mis sensores**.
+<br><br>
 En caso de elegir la opción **Editar** se carga un nuevo formulario que se debe llenar con la nueva información del dispositivo.
 
 <p align="center">
@@ -138,7 +140,8 @@ En caso de elegir la opción **Editar** se carga un nuevo formulario que se debe
 </p>
 
 Después de hacer los ajustes y dar click en el botón **Guardar** se carga nuevamente la información del sensor con el fin de poder verificar los valores de los campos que han sido editados.
-
+<br><br>
+Es importante aclarar que la lista de sensores solo puede ser accedida desde la opción **Sensores** que se encuentra disponible en la lista de dispositivos (**Mis dispositivos**).
 
 
 ## Mediciones ##
