@@ -45,15 +45,25 @@ Esta página da acceso a los usuarios a tres opciones:
 Si el usuario ingresa correctamente su _email_ se enviará un correo con los datos de acceso de la cuenta.
 
 
-Cuando el usuario ingresa correctamente sus credenciales en la pantalla de _login_, se accede a la _URL_ principal para el registro de sensores y dispositivos. Así como a las opciones de modificación de contraseña y visualización de las mediciones.
+Cuando el usuario ingresa correctamente sus credenciales en la pantalla de _login_, se accede a la _URL_ principal para el registro de sensores y dispositivos. De igual manera, se cuenta con las opciones de modificación de contraseña y visualización de las mediciones.
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/app.png">
 </p>
 
+En esta _URL_ se puede modificar la contraseña al hacer click en **Cambiar contraseña**
 
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/new_pass.png">
+</p>
+
+Si la nueva contraseña y su confirmación son iguales, esta modificación del _password_ es almacenada en la base de datos y se muestra un mensaje _flash_ al usuario donde dice que el proceso se hizo con éxito.
 
 ### Dispositivos ###
+
+Esta sección presenta las opciones disponibles para la creación, modificación, lectura y eliminación de dispositivos en la base de datos.
+<br><br>
+
 
 
 ### Sensores ###
