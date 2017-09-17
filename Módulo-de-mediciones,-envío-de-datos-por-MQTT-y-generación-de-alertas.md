@@ -18,11 +18,11 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 
 | Carpeta | Contenido y aporte al módulo | 
 | ----- | ---- |
-| models | archivos `user.js`, `devices.js` y `sensors.js`* que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
+| models | archivos `user.js`, `devices.js` y `sensors.js` [^nota1] que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
 | views | archivo `email.jade`** que constituye la plantilla de los correos electrónicos envíados como alertas cuando las mediciones salen de los límites establecidos por el usuario |
 
-(*) Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
+[^nota1]: Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
 <br><br>
 (**) El correo electrónico enviado por la aplicación contiene en su cuerpo una cadena de caracteres con los valores del archivo _.JSON_ recibido de los sensores.
 
