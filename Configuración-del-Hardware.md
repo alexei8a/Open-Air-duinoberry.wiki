@@ -3,6 +3,12 @@ Inicialmente, se utiliza una tarjeta _Arduino UNO_ para probar cada uno de los s
 Para tal fin, se realizan montajes simples y se utilizan programas sencillos que son cargados en la tarjeta, con el fin de mostrar los valores de las mediciones realizadas por cada sensor.
 <br><br>
 
+A continuacion se muestra una tabla que resume las principales caracteristicas de los sensores utilizados en el proyecto.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/tabla.png">
+</p>
+
 ## Configuración ##
 
   - [Configuración de los sensores individualmente](#configuración-de-los-sensores-individualmente)
@@ -131,13 +137,11 @@ Esquema de conexión para los sensores _MQ7_, _DHT11_ y  _BMP180_.
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/MQ7_DHT11_BMP180_bb.png">
-  <br><br>
 </p>
 
 Esquema de conexión para los sensores _MQ135_, _DHT22_ y  _GP2Y1010AU0F_.
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/MQ135_DHT22_GPY_bb.png">
-  <br><br>
 </p>
 
 
