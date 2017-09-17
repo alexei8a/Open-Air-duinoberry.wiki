@@ -59,6 +59,17 @@ Además, se establecen las rutas que seguirá la aplicación para la creación, 
 ## Ejecución y prueba ##
 
 Para ejecutar este módulo se debe abrir una **terminal** y acceder a la carpeta del módulo mediante comandos `cd`. Estando en esta carpeta raíz, se ejecuta la instrucción `node app.js` y en la consola se podrá observar que el servidor se encuentra en línea en `192.168.0.77:9090`.
-<br><br>
+
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/sensores-terminal.png">
+  <br><br>
+</p>
+
 A continuación se puede acceder desde cualquier dispositivo en la misma red a la dirección _IP_ 192.168.0.77:9090 y allí se podrá interactuar con la página _web_.
-<br><br>
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/sensores-terminal.png">
+  <br><br>
+</p>
+
