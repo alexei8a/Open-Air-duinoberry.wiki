@@ -21,7 +21,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | public | archivo `favicon.ico` y carpetas `css`, `img` y `js`* que sirven para dar estilo a la página _Web_ que se carga del lado del cliente |
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
 | views | archivos `.jade`** que se distribuyen en diferentes carpetas y son los encargados de la renderización de la página en sus diferentes rutas |
-| models | archivos `user.js`, `devices.js` y `sensors.js`* que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
+| models | archivos `user.js`, `devices.js` y `sensors.js`\*\*\* que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
 | app | contiene los archivos `gps.js`, `metadata.js`, `routes_app.js` y `routes_sensor.js` que se encargan de la configuración de variables y rutas que se cargan en el archivo `app.js` |  
 | middlewares | en su interior se encuentran los archivos `session.js`, `find_device.js`, `find_sensor.js`, `device_permission.js` y `sensor_permission.js` que son encargados de gestionar las sesiones, las búsquedas de dispositivos y sensores y los permisos para edición de los mismos |
 
