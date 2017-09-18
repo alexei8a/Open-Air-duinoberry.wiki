@@ -189,3 +189,8 @@ En caso de seleccionar la opción **Mediciones actuales** en la página de los a
 Esta página se cargará automáticamente cada 30 segundos y graficará las mediciones recibidas desde el momento en que se abrió. En caso de dar click en el botón **Refresh** de la parte central inferior se reiniciará el proceso de graficación de las mediciones.
 <br><br>
 Para observar cambios en esta página, es necesario tener conectados los dispositivos y sensores con el fin de éstos hagan el envío de los datos vía _MQTT_.
+
+<p align="center">
+  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/pikachu.gif">
+</p>
+
