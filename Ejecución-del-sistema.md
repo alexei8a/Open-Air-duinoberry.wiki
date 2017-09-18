@@ -190,7 +190,4 @@ Esta página se cargará automáticamente cada 30 segundos y graficará las medi
 <br><br>
 Para observar cambios en esta página, es necesario tener conectados los dispositivos y sensores con el fin de éstos hagan el envío de los datos vía _MQTT_.
 
-<p align="center">
-  <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/picachu.gif">
-</p>
 
