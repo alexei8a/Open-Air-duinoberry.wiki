@@ -1,6 +1,6 @@
 Para que el sistema funcione es importante activar simultáneamente los 3 módulos descritos en la [_Wiki_](https://github.com/alexei8a/Open-Air-duinoberry/wiki) del proyecto. 
 <br><br>
-Es importante aclarar que cada módulo se iniciará desde una **terminal** diferente mediante el uso de comandos `cd` (para acceder a la carpeta de cada uno) y la ejecución de la línea de código `node app.js`.
+Es importante aclarar que cada módulo se iniciará desde una **terminal** diferente mediante la ejecución del _script_ de _shell_ `Open-Air-duinoberry.sh`. Dicho archivo es unejecutable que se puede correr al hacer docke _click_. Cuando se ejecuta este _script_ se abrirán 3 **terminales** _(Nota: **NO** cierres ninguna de ellas o los módulos NO se ejecutarán)_.
 <br><br>
 En este momento, puede dirigirse a la _IP_ **192.168.0.77:9090** desde cualquier navegador de cualquier dispositivo conectado a la red local.
 
