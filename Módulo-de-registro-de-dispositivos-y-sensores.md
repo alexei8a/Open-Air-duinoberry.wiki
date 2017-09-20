@@ -31,7 +31,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 <br><br>
 [\*\*\*]: Estos archivos son los mismos del módulo de [**mediciones, envío de datos por _MQTT_ y generación de alertas**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/Módulo-de-mediciones,-envío-de-datos-por-MQTT-y-generación-de-alertas)
 <br><br>
-[\*\*\*\*]: El archivo `gps.js` se encarga de obetener los datos de latitud y longitud del sistema mediante el uso de `johnny-five`. Los metadatos de los sensores son asignados mediante el archivo `metadata.js`. Por su parte, `routes_app.js` y `routes_sensor.js` se encargan de las rutas y los algoritmos para hacer operaciones _CRUD_ con los dispositivos y sensores respectivamente.
+[\*\*\*\*]: El archivo `gps.js` se encarga de obtener los datos de latitud y longitud del sistema mediante el uso de `johnny-five`. Los metadatos de los sensores son asignados mediante el archivo `metadata.js`. De igual manera, las propiedades de los dispositivos son asignadas mediante el archivo `properties.js`. Por su parte, los archivos `routes_app.js` y `routes_sensor.js` se encargan de las rutas y los algoritmos para hacer operaciones _CRUD_ con los dispositivos y sensores respectivamente. Adicionalmente, los archivos `datastream.js`, `featureOfInterest.js`, `observation.js` y `observedProperties.js` se encargan de modelar la base de datos de acuerdo a la especificación del estándar [**Sensorthing**](http://docs.opengeospatial.org/is/15-078r6/15-078r6.html) del [_OGC_](http://www.opengeospatial.org/).
 <br><br>
 [\*\*\*\*\* ]: Estos archivos se encargan de gestionar las sesiones, las búsquedas de dispositivos y sensores y los permisos para edición de los mismos.
 
