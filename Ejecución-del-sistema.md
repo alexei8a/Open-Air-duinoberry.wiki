@@ -9,7 +9,7 @@ En este momento, puede dirigirse a la _IP_ **192.168.0.77:9090** desde cualquier
   <br><br>
 </p>
 
-A continuación se muestran algunas maneras de interactuar con la página _web_
+A continuación se muestran algunas rutas de interacción con la página _web_
 
   - [Usuarios](#usuarios)
   - [Dispositivos](#dispositivos)
