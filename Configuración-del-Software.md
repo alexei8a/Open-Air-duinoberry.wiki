@@ -85,7 +85,7 @@ En esta sección se hace explican algunos detalles relevantes de las herramienta
 ### _Redis_ ### 
 Es un motor de base de datos en memoria que se basa en el almacenamiento de tablas _hash_ (clave/valor) que puede ser utilizado para la implementación de bases de datos persistentes.
 <br><br>
-Esta base de datos, compĺementa el servicio ofrecido por _MongoDB_ en el módulo de registro de dispositivos y sensores.
+Esta base de datos, complementa el servicio ofrecido por _MongoDB_ en el módulo de registro de dispositivos y sensores.
 <br><br>
 Se hace necesario realizar la instalación de este gestor como un programa aparte. En el siguiente [link](http://mjavery.blogspot.com.co/2016/05/setting-up-redis-on-raspberry-pi.html) se encuentra el proceso de instalación y puesta a punto de _redis_. Es importante aclarar que la línea `sudo update-rc.d redis defaults` debe ser modificada por `sudo update-rc.d redis_6379 defaults` para que la aplicación se ejecute cada vez que se inicia el sistema operativo correctamente.
 <br><br>
