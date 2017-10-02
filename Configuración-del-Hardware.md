@@ -108,7 +108,7 @@ Los programas de _Arduino_ y los esquemas de conexión de _Fritzing_ se encuentr
 
 Esta tarjeta de desarrollo tiene conectado únicamente el _GPS_ y se comunicará con la _Raspberry Pi 3_ mediante la comunicación serial propia del cable _USB_. 
 <br><br>
-El esquema de conexión `GPS.fzz` se encuentra dispobile en la carpeta **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry)
+El esquema de conexión `GPS.fzz` se encuentra disponible en la carpeta **Fritzing** del [repositorio](https://github.com/alexei8a/Open-Air-duinoberry)
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/GPS_bb.png">
