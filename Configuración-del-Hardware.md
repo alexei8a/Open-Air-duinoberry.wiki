@@ -54,7 +54,7 @@ Además, se requiere utilizar el conversor Análogo – Digital con que cuenta e
 En cuanto a los esquemas de conexión de los sensores se utilizan los que se encuentran referenciados en el siguiente [tutorial](http://www.naylampmechatronics.com/blog/42_Tutorial-sensores-de-gas-MQ2-MQ3-MQ7-y-MQ13.html)
 
 ### Sensor _BMP180_ ### 
-Este sensor digital, funciona con un voltaje de 3.3V y es capaz de medir presión atmosférica con una precisión de 0.12 hPa em condiciones normales. Para estas mediciones usa un principio piezo-resistivo.
+Este sensor digital, funciona con un voltaje de 3.3V y es capaz de medir presión atmosférica con una precisión de 0.12 hPa en condiciones normales. Para estas mediciones usa un principio piezo-resistivo.
 <br><br>
 En cuanto a la medición de temperatura, el componente sensor se basa en el principio resistivo, llegando a obtener mediciones de una precisión alrededor de los 0.5°C.
 <br><br>
