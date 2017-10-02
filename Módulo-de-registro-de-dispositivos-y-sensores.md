@@ -52,7 +52,7 @@ Este archivo usa algunos de los módulos descritos en la sub-sección [**Módulo
 <br><br>
 La estructura del archivo contiene los `require` de los diferentes módulos a utilizar, la configuración básica de algunos de ellos como `mongoose`, `express`, `socket.io`, `jade`, `express-flash`, `crypto`, `express-mailer`, entre otros. Adicionalmente se hace `require` de otros archivos `.js` que se encuentran en la estructura del proyecto.
 <br><br>
-También posee funciones como `encrypt(text)` y `decrypt(text)` que se usan para cifrar y descrifrar la contraseña del correo electrónico, tanto del usuario como del administrador del sistema. 
+También posee funciones como `encrypt(text)` y `decrypt(text)` que se usan para cifrar y descifrar la contraseña del correo electrónico, tanto del usuario como del administrador del sistema. 
 <br><br>
 Además, se establecen las rutas que seguirá la aplicación para la creación, lectura, edición y eliminación de usuarios, dispositivos y sensores.
 
