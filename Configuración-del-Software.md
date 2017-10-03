@@ -29,7 +29,7 @@ Para este fin se decide utilizar _Mosquitto_, un bróker MQTT  de código abiert
 <br><br>
 En el siguiente [enlace](https://mosquitto.org/man/mosquitto-8.html) se encuentra la documentación correspondiente a _Mosquitto_
 <br><br>
-Este broker, cuenta principalmente con dos métodos `mosqutto_sub`, que se utiliza para suscribirse a los tópicos  y `mosqutto_pub` que sirve para publicar mensajes en los tópicos.
+Este broker, cuenta principalmente con dos métodos `mosquitto_sub`, que se utiliza para suscribirse a los tópicos  y `mosquitto_pub` que sirve para publicar mensajes en los tópicos.
 <br><br>
 Con el fin de probar la conexión de la _Raspberry_ con _Mosquitto_ se hace una prueba abriendo dos terminales, uno de ellos será el suscriptor a un tópico específico y el otro publicará un mensaje en el tópico en cuestión.
 <br><br>
