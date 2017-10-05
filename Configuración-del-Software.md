@@ -59,19 +59,19 @@ Para conocer más sobre _MongoDB_ puedes ver los videotutoriales disponibles en 
 ### _NodeJS_ ### 
 Este entorno de ejecución de _Javascript_ utiliza como gestor de paquetes _npm_ que consiste en un amplio repositorio de _API's_ e interfaces que son importadas fácilmente en los programas desarrollados en _NodeJS_.
 <br><br>
-_NodeJS_ utiliza entradas y salidas asíncronas que pueden ejecutarse concurrentemente en gran cantidad en un único hilo de ejecución. De esta manera, este entorno de ejecución, responde a aplciaciones que hacen muchas solicitudes en un pequeño lapso de tiempo, mediante la utilización de funciones _callback_.
+_NodeJS_ utiliza entradas y salidas asíncronas que pueden ejecutarse concurrentemente en gran cantidad en un único hilo de ejecución. De esta manera, este entorno de ejecución, responde a aplicaciones que hacen muchas solicitudes en un pequeño lapso de tiempo, mediante la utilización de funciones _callback_.
 <br><br>
 De esta manera, _NodeJS_ se convierte en una herramienta útil para el procesamiento de las mediciones provenientes de los sensores que se efectuarán constantemente durante la ejecución del código.
 <br><br>
 _NodeJS_ cuenta con algunos "módulos básicos" compilados en el momento de la instalación. También es posible descargar nuevos módulos mediante el uso de _npm_ o mediante la carga de archivos _JavaScript_.
 <br><br>
-Para la creación de un proyecto en _NodeJS_ se crea una carpeta raíz para el proyecto, y después de ingresar a ella en una **terminal** se hace la incialización del proyecto con el comando `npm init` que pregunta los datos iniciales del proyecto y creará un archivo llamado `package.json` con las respuestas a las preguntas realizadas al ejecutar el comando.
+Para la creación de un proyecto en _NodeJS_ se crea una carpeta raíz para el proyecto, y después de ingresar a ella en una **terminal** se hace la inicialización del proyecto con el comando `npm init` que pregunta los datos iniciales del proyecto y creará un archivo llamado `package.json` con las respuestas a las preguntas realizadas al ejecutar el comando.
 <br><br>
 Este archivo `package.json` contiene todas las dependencias y módulos instalados para la ejecución del proyecto.
 <br><br>
 Para instalar un módulo se ejecuta `npm install nombre_mod --save` reemplazando nombre_mod por el nombre del módulo en cuestión. El uso del parámetro --save hace que se guarde la dependencia del módulo instalado en el archivo `package.json`
 <br><br>
-Cuando se importa un proyecto ya realizado, se deben verificar las depencias, entrando a la carpeta principal del proyecto y ejecutando `npm install`, de esta manera los módulos que están referenciados en el `package.json` son instalados para la ejecución del código.
+Cuando se importa un proyecto ya realizado, se deben verificar las dependencias, entrando a la carpeta principal del proyecto y ejecutando `npm install`, de esta manera los módulos que están referenciados en el `package.json` son instalados para la ejecución del código.
 <br><br>
 Para más información sobre _NodeJS_, puedes revisar su [documentación](https://nodejs.org/es/docs/)
 
@@ -92,7 +92,7 @@ Se hace necesario realizar la instalación de este gestor como un programa apart
 Cuando ya se encuentra instalado este gestor de bases de datos, puede ser probado mediante el comando `redis-cli` a lo cual debe responder `127.0.0.1:6379>`
 
 ### Módulos _NodeJS_ ### 
-A lo largo del desarrollo de los módulos componentes del _software_ embebido en la _raspberry_ se utiliza una serie de módulos que se resumen en la siguiente tabla.
+A lo largo del desarrollo de los módulos componentes del _software_ embebido en la _Raspberry_ se utiliza una serie de módulos que se resumen en la siguiente tabla.
 
  
 | Módulo | Aporte al sistema |
@@ -108,17 +108,17 @@ A lo largo del desarrollo de los módulos componentes del _software_ embebido en
 | _Crypto_ | Librería que cuenta con diversidad de algoritmos para el cifrado de los datos. Se utiliza para cifrar las contraseñas antes de ser guardadas en la base de datos. También, es usada para descifrar los datos cuando es requerido |
 | _Mongoose_ | Módulo que habilita la conexión de la aplicación con _MongoDB_ y que además permite la creación de modelos para la base de datos|
 | _Express-session_ | Se encarga de gestionar las sesiones abiertas al crear usuarios y hacer _login_ |
-| _Serve-favicon_ | Habilita la utilización de un archivo `.ico` que se usará como icono en el navegador donde se carga la aplicacipón |
+| _Serve-favicon_ | Habilita la utilización de un archivo `.ico` que se usará como icono en el navegador donde se carga la aplicación |
 | _Morgan_ | Habilita que se muestren en consola cada una de las solicitudes _GET_ y _POST_ de la _API REST_ |
 | _Body-parser_ | Permite que la aplicación tome datos desde formularios y cuadros que interactúan con el usuario |
 | _Cookie-parser_ | Gestiona las _cookies_ que se crean en cada sesión de usuario |
 | _Path_ | Habilita que la aplicación pueda utilizar rutas de archivos |
-| _Method-override_ | Permite la sobreescritura de métodos. Es útil para la implemenatción de los métodos _PUT_ de la _API REST_ |
+| _Method-override_ | Permite la sobreescritura de métodos. Es útil para la implementación de los métodos _PUT_ de la _API REST_ |
 | _Connect-redis_ | Habilita la conexión con las bases de datos _redis_ |
 | _Express-mailer_ | Al ser configurado, permite que la aplicación envíe correos electrónicos |
 | _MQTT_ | Gestiona la comunicación vía _MQTT_ de la aplicación, habilita la conexión con _Mosquitto_ |
 | _Mongodb_ | Habilita la comunicación de la aplicación con las bases de datos de _MongoDB_. La principal diferencia con _Mongoose_ es que _MongoDB_ no permite la creación de modelos de datos |
-| _Moment_ | Facilita el uso y maniṕulación de datos propios de la variable tiempo |
+| _Moment_ | Facilita el uso y manipulación de datos propios de la variable tiempo |
 
 Todos estos módulos de _NodeJS_ son instalados en la carpeta requerida mediante el comando `npm install nombre_modulo --save` donde cada nombre de módulo se escribe en minúsculas.
 
