@@ -1,7 +1,7 @@
 Este módulo se encuentra disponible en la carpeta [**/nodeJS/sensores**](https://github.com/alexei8a/Open-Air-duinoberry/tree/master/nodeJS/sensores) del repositorio.
 <br><br>
 
-En esta sección se presenta la estructura básica del módulo y las instrucciones para la ejecución y pureba del mismo.
+En esta sección se presenta la estructura básica del módulo y las instrucciones para la ejecución y prueba del mismo.
 
   - [Estructura del módulo](#estructura-del-modulo)
   - [Ejecución y prueba](#ejecución-y-prueba)
@@ -25,7 +25,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | app | contiene los archivos `gps.js`, `metadata.js`,`properties.js`, `datastream.js`, `featureOfInterest.js`, `observation.js`, `observedProperties.js`  `routes_app.js` y `routes_sensor.js`\*\*\*\* que se encargan de la configuración de variables y rutas que se cargan en el archivo `app.js` |  
 | middlewares | en su interior se encuentran los archivos `session.js`, `find_device.js`, `find_sensor.js`, `device_permission.js` y `sensor_permission.js`\*\*\*\*\* que permiten controlan el acceso a la aplicación y habilitan las operaciones de acceso y modificación de dispositivos y sensores |
 
-[*]: El archivo `favicon.ico` es una imágen que carga en la parte superior izquierda del navegador al carga la aplicación. La carppeta `css` contiene una hoja de estilos para la página. Por su parte, la carpeta `img` contiene algunas imágenes que se cargan en las diferentes vistas de la aplicación. Finalmente, la carpeta `js` contiene el archivo `client.js`que se encarga de manejar el tiempo real de la aplicación en cuanto a la conexión de usuarios y actualización de dispositivos y sensores.
+[*]: El archivo `favicon.ico` es una imagen que carga en la parte superior izquierda del navegador al carga la aplicación. La carpeta `css` contiene una hoja de estilos para la página. Por su parte, la carpeta `img` contiene algunas imágenes que se cargan en las diferentes vistas de la aplicación. Finalmente, la carpeta `js` contiene el archivo `client.js` que se encarga de manejar el tiempo real de la aplicación en cuanto a la conexión de usuarios y actualización de dispositivos y sensores.
 <br><br>
 [**]: Estas plantillas son las encargadas de renderizar las diferentes _URL_ que se cargan en las rutas de la aplicación.
 <br><br>
@@ -43,7 +43,7 @@ Los archivos que se encuentran en la carpeta raíz de este módulo se explican a
 | ----- | ---- |
 | `package.json` | archivo que contiene metadatos del módulo, como el nombre del autor, la licencia, palabras clave, y las dependencias de módulos necesarias para la ejecución del archivo principal `app.js`, entre otras cosas |
 | `package-lock.json` | archivo complementario del `package.json` que facilita la instalación de las mismas versiones de los módulos utilizados en el proyecto cuando se ejecuta un `npm install` |  
-| `realtime.json` | archivo que configura el uso de `socket.io` para la conexión y actuialización de la base de datos en tiempo real|  
+| `realtime.json` | archivo que configura el uso de `socket.io` para la conexión y actualización de la base de datos en tiempo real|  
 | [`app.js`](#appjs) | archivo principal ejecutable cuando se aplica el comando `node app.js` dentro de la carpeta del módulo |  
 
 #### `app.js` ####
