@@ -1,7 +1,7 @@
 Este módulo se encuentra disponible en la carpeta [**/nodeJS/mqtt**](https://github.com/alexei8a/Open-Air-duinoberry/tree/master/nodeJS/mqtt) del repositorio.
 <br><br>
 
-En esta sección se presenta la estructura básica del módulo y las instrucciones para la ejecución y pureba del mismo.
+En esta sección se presenta la estructura básica del módulo y las instrucciones para la ejecución y prueba del mismo.
 
   - [Estructura del módulo](#estructura-del-modulo)
   - [Ejecución y prueba](#ejecución-y-prueba)
@@ -20,7 +20,7 @@ A continuación se enuncian los nombres de las carpetas existentes en este módu
 | ----- | ---- |
 | models | archivos `user.js`, `devices.js` y `sensors.js`* que modelan la base de datos de _MongoDB_ donde se almacenarán los valores de las mediciones realizadas por los sensores |
 | node_modules | variedad de carpetas de instalación de los módulos que se requieren para ejecutar el archivo principal `app.js` que se encuentra en la raíz del módulo |  
-| views | archivo `email.jade`** que constituye la plantilla de los correos electrónicos envíados como alertas cuando las mediciones salen de los límites establecidos por el usuario |
+| views | archivo `email.jade`** que constituye la plantilla de los correos electrónicos enviados como alertas cuando las mediciones salen de los límites establecidos por el usuario |
 
 [*]: Estos archivos son los mismos del módulo de [**registro de dispositivos y sensores**](https://github.com/alexei8a/Open-Air-duinoberry/wiki/M%C3%B3dulo-de-registro-de-dispositivos-y-sensores)
 <br><br>
