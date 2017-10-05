@@ -71,7 +71,7 @@ Su estructura básica consta de 6 terminales (2 para la alimentación del sensor
 <br><br>
 La señal proveniente del sensor es análoga, por lo cual debe hacerse un proceso de calibración del sensor para obtener las mediciones.
 <br><br>
-De acuerdo con su [datasheet](https://www.sparkfun.com/datasheets/Sensors/gp2y1010au_e.pdf), este sensor es capaz de medir conecntraciones de hasta 0.1mg/m3.
+De acuerdo con su [datasheet](https://www.sparkfun.com/datasheets/Sensors/gp2y1010au_e.pdf), este sensor es capaz de medir concentraciones de hasta 0.1mg/m3.
 <br><br>
 Para la conexión del sensor y la programación de la _Arduino_ se utilizó el siguiente [tutorial](http://www.instructables.com/id/How-to-Interface-With-Optical-Dust-Sensor/).
 
