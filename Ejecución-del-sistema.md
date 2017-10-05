@@ -19,22 +19,22 @@ A continuación se muestran algunas rutas de interacción con la página _web_
 
 ## Usuarios ##
 
-La pantalla inicial de la página _web_ presenta las opciones: Iniciar sesión o Registro de usuarrio nuevo. 
+La pantalla inicial de la página _web_ presenta las opciones: Iniciar sesión o Registro de usuario nuevo. 
 <br><br>
-Inicialmente, se creará un nuevo usuario dando click a la opción **Registro de usuarrio nuevo**
+Inicialmente, se creará un nuevo usuario dando click a la opción **Registro de usuario nuevo**
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/signup.png">
 </p>
 
-En esta _URL_ se hacen verificaciones con el fin de asegurar que no existan duplicados de usuario ni correo electrónico en la base de datos. También, con el uso de una expresión regular se asegua que el correo electrónico ingresado tenga la estructura básica de un _e-mail_. Además, se verifica que la contraseña y su confirmación coincidan. En el caso en que no se cumpla con alguna de las condiciones necesarias para la creación de un nuevo usuario, un mensaje _flash_ aparecerá en pantalla indicando al usuario el problema ocurrido. Por otra parte, cuando se crea el usuario correctamente se accede a la página de _login_. Adicionalmente, la aplicación envía un correo electrónico de bienvenida al usuario nuevo.
+En esta _URL_ se hacen verificaciones con el fin de asegurar que no existan duplicados de usuario ni correo electrónico en la base de datos. También, con el uso de una expresión regular se asegura que el correo electrónico ingresado tenga la estructura básica de un _e-mail_. Además, se verifica que la contraseña y su confirmación coincidan. En el caso en que no se cumpla con alguna de las condiciones necesarias para la creación de un nuevo usuario, un mensaje _flash_ aparecerá en pantalla indicando al usuario el problema ocurrido. Por otra parte, cuando se crea el usuario correctamente se accede a la página de _login_. Adicionalmente, la aplicación envía un correo electrónico de bienvenida al usuario nuevo.
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/login.png">
 </p>
 
 Esta página da acceso a los usuarios a tres opciones: 
-- **Ingresar**: En caso de llenar el formaulario requerido con una combinación de usuario y contraseña que se encuentre guardada en la base de datos, se accederá a la siguiente página. En caso contrario, se avisará al usuario del error mediante la aparición de mensajes _flash_ en el navegador.
+- **Ingresar**: En caso de llenar el formulario requerido con una combinación de usuario y contraseña que se encuentre guardada en la base de datos, se accederá a la siguiente página. En caso contrario, se avisará al usuario del error mediante la aparición de mensajes _flash_ en el navegador.
 - **Deseo registrarme**: Se hace un retorno a la página de _login_
 - **Recordar contraseña**: Esta opción permite al usuario, mediante el ingreso de su _email_, la recuperación de sus datos de inicio de sesión.
 
@@ -145,7 +145,7 @@ Es importante aclarar que la lista de sensores solo puede ser accedida desde la 
 
 ## Mediciones ##
 
-En la página de inicio después de hacer autentificación en la aplicación, existe la posibilidad de ver las mediciones de los sensores.
+En la página de inicio después de hacer autenticación en la aplicación, existe la posibilidad de ver las mediciones de los sensores.
 
 <p align="center">
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/app.png">
@@ -186,7 +186,7 @@ En caso de seleccionar la opción **Mediciones actuales** en la página de los a
   <img src="https://github.com/alexei8a/Open-Air-duinoberry/blob/master/Screenshots/new_measures.png">
 </p>
 
-Esta página se cargará automáticamente cada 30 segundos y graficará las mediciones recibidas desde el momento en que se abrió. En caso de dar click en el botón **Refresh** de la parte central inferior se reiniciará el proceso de graficación de las mediciones.
+Esta página se cargará automáticamente cada 30 segundos y realizará las gráficas de las mediciones recibidas desde el momento en que se abrió. En caso de dar click en el botón **Refresh** de la parte central inferior se reiniciará el proceso de realización de las gráficas de las mediciones.
 <br><br>
 Para observar cambios en esta página, es necesario tener conectados los dispositivos y sensores con el fin de éstos hagan el envío de los datos vía _MQTT_.
 <br><br>
